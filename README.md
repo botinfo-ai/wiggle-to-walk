@@ -1,7 +1,7 @@
-# wiggle-to-walk: a robot dog that does not know how its motors are wired works it out from a 10 s wiggle, then walks
+# wiggle-to-walk: a simulated robot dog that does not know how its motors are wired works it out from a 9 s wiggle, then walks
 
 Five quadruped models from MuJoCo Menagerie (Unitree Go2, Go1 and A1, Boston Dynamics Spot, Google Barkour vB; commit
-`98a70c5`). For each test, a "wiring" hides which motor is which: the order of the 12 motor channels, each motor's
+`98a70c5`, 2026-11-02). For each test, a "wiring" hides which motor is which: the order of the 12 motor channels, each motor's
 direction and each motor's zero are scrambled. A learner of about 160 lines of numpy (no neural network, no training
 data, no AI model at run time) stands still for 1 s, wiggles every motor at once for 9 s with its feet on the floor, works
 out from that wiggle which motors make up each leg, and then trots by moving its feet through the map it just learned.
@@ -26,18 +26,18 @@ floor (budget 1,800 s). 14.0 s = 1 s still + 9 s of wiggles + a first trot that 
 | `imu`, wirings 0-9 | joints + an IMU only (noise and bias), one torque limit for all motors | 10/10, 14.0 s | 10/10, 54.0 s | 10/10, 14.0 s | 10/10, 18.0 s | 10/10, 14.0 s |
 | `imu_fresh`, wirings 2000-2049 | same | 50/50, 14.0 s | 47/50, 62.0 s | 50/50, 14.0 s | 50/50, 20.9 s | 50/50, 14.0 s |
 
-(walked / tried, median seconds; a wiring that did not walk counts as its whole budget.) On the 500 fresh wirings it
-walked on 496. The three Go1 wirings that did not walk with the IMU (2004, 2018, 2033) ran the learner's search until it
-stopped at 1,610 s, 404 tries.
+(walked / tried, median seconds; a run that did not walk counts as its whole budget.) The fresh lanes are 100 fresh
+wirings (1000-1049 and 2000-2049), each run on all 5 bodies: it walked in 496 of those 500 runs. The three Go1 wirings that did not walk with the
+IMU (2004, 2018, 2033) ran the learner's search until it stopped at 1,610 s, 404 tries.
 
 Forecasts we wrote down before reading the fresh rows (2026-12-13, in BotInfo's internal record, which is not public, so
 readers have only our word for the timing): `pose_fresh` on wirings 1001-1049, at least 44 walked and median at most 60 s
 on each body: met. `imu_fresh`, at least 45 of 50 walked and median at most 60 s on each
 body: missed, on Go1's median (62.0 s).
 
-What it learned about its body (`id` lanes, wirings 0-9, both sensor sets): the hip and knee motor of every leg were
-paired right on 50 of 50 wirings. Asked to move one foot 2 cm forward or 2 cm up (400 commands per sensor set), the
-learner's own map sent the real foot within a median 4.5 degrees of the commanded direction with the IMU (399 of 400
+What it learned about its body (`id` lanes, wirings 0-9 on each of the 5 bodies, both sensor sets): the hip and knee
+motor of every leg were paired right in 100 of 100 runs (50 of 50 with each sensor set). Asked to move one foot 2 cm forward
+or 2 cm up (400 commands per sensor set), the learner's own map sent the real foot within a median 4.5 degrees of the commanded direction with the IMU (399 of 400
 within 15 degrees) and 5.8 degrees with the simulator's trunk pose (387 of 400), at 0.93-0.94 times the commanded size; a
 map built from the true leg geometry: 1.2 degrees. Foot positions are checked with the simulator's own kinematics, trunk
 held still.
@@ -96,6 +96,8 @@ orientation come from the simulator; in `imu` they do not (see `env_imu.py` for 
 
 - Simulation only. MuJoCo's contacts are not a real floor. Go1, A1, Spot and Barkour vB are Menagerie's models with
   their position servos turned into torque motors; Go2 uses the torque motors Menagerie publishes, unchanged (`env_any.py`).
+- Every body runs at a 2 ms timestep. Barkour vB's `scene.xml` sets 1 ms; `env_any.py` changes it to 2 ms. The Go2, Go1,
+  A1 and Spot files set no timestep and run at MuJoCo's default of 2 ms.
 - The trot is a template we wrote; the learner chooses its numbers, not the gait.
 - The trot defaults were tuned on wirings 0-2 (`pose`); wirings 0-9 include them. Wiring 1000 was seen once by a smoke
   test before the forecast for 1001-1049 was written. The IMU learner was run once on wirings 0-2 and not changed.
@@ -110,23 +112,25 @@ difference rather than a different result. `run_learner.py` uses SIGALRM for its
 Windows. `results.json` was written by an earlier version of `run_learner.py` whose rows have no `sensors` and `tau`
 fields; the lane name (`imu...`, `pose_taumax`) says which applied.
 
-## Closest work we read (each from its own abstract or page)
+## Closest work we read (each from its own abstract or page, except where marked as our reading of a full text)
 
 - Bongard, Zykov and Lipson, "Resilient Machines Through Continuous Self-Modeling", Science 2006
   ([doi](https://doi.org/10.1126/science.1133687), [abstract](https://api.openalex.org/works/doi:10.1126/science.1133687)):
   a four-legged machine "uses actuation-sensation relationships to indirectly infer its own structure", then uses that
   self-model to generate forward locomotion, and adapts when a leg part is removed. The idea we build on.
-- Díaz Ledezma and Haddadin, "Machine learning-driven self-discovery of the robot body morphology", Science Robotics
+- Díaz Ledezma and Haddadin, "Machine learning–driven self-discovery of the robot body morphology", Science Robotics
   2023 ([doi](https://doi.org/10.1126/scirobotics.adh0972), [abstract](https://api.openalex.org/works/doi:10.1126/scirobotics.adh0972)):
   from unorganized proprioceptive signals, infers a robot's mechanical topology and the location and orientation of its
   joints (a manipulator, a hexapod, a humanoid).
 - Dujany et al., "Emergent adaptive gait generation through Hebbian sensor-motor maps by
   morphological probing", IROS 2020 ([doi](https://doi.org/10.1109/iros45743.2020.9341211), [abstract](https://api.openalex.org/works/doi:10.1109/iros45743.2020.9341211)):
-  twitching plus Hebbian learning form sensor-motor maps that set the coupling of phase oscillators; the gait adapts to
-  sensor loss and limb injuries within a few gait cycles (a quadruped and a hexapod).
-- Hu, Wang, Liu, Shen and Lipson, arXiv 2403.10496, 2024 ([page](https://arxiv.org/abs/2403.10496), [full text](https://arxiv.org/html/2403.10496v1)): a deep classifier
-  trained on simulated motion data of generated robots (body pose, joint angles and commanded actions) identifies a
-  reconfigurable quadruped's leg configuration; its actions come in a fixed motor order.
+  twitching plus Hebbian learning form sensor-motor maps whose coefficients set the coupling weights of phase
+  oscillators; those weights can adapt to sensor loss and limb injuries within a few gait cycles (a quadruped and a
+  hexapod).
+- Hu, Wang, Liu, Shen and Lipson, "Reconfigurable Robot Identification from Motion Data", arXiv 2403.10496, 2024 ([page](https://arxiv.org/abs/2403.10496), [full text](https://arxiv.org/html/2403.10496v1)): a 12-DoF
+  reconfigurable legged robot, a dataset of 200k unique configurations, and a deep network (a robot signature encoder and
+  a configuration decoder) that predicts the robot's configuration from proprioceptive signals. Our reading of the full
+  text, not stated in the abstract: it lists the joints and legs in a fixed order.
 - Li, Zhang, Chen, Matusik et al., "Controlling diverse robots by inferring Jacobian fields with deep networks", Nature
   2025 ([doi](https://doi.org/10.1038/s41586-025-09170-0), [abstract](https://api.openalex.org/works/doi:10.1038/s41586-025-09170-0)):
   deep networks map one camera's video to how every 3D point moves with each actuator, trained by watching random
@@ -135,7 +139,13 @@ fields; the lane name (`imu...`, `pose_taumax`) says which applied.
   segment lengths, body dimensions, angular offsets and IMU biases fitted by nonlinear least squares.
 
 What this repo adds, as far as we found: the channel order, direction and zero are all hidden; the answer comes in
-closed form from 10 s of planted wiggling with no training; and the same learner walks five published quadruped models,
-with the parts a planted wiggle cannot tell apart (left and right abduction) named and left out.
+closed form from 9 s of planted wiggling (after 1 s of standing still) with no training; and the same learner walks
+five published quadruped models, with the parts a planted wiggle cannot tell apart (left and right abduction) named and left out.
+
+## Licence
+
+This repo's code is under the Apache License 2.0 (`LICENSE`). The robot models are not in the repo: `run.py` fetches them
+from MuJoCo Menagerie at commit `98a70c5`, and they keep Menagerie's licences (Unitree Go2, Go1 and A1 and Boston
+Dynamics Spot: BSD-3-Clause; Google Barkour vB: Apache-2.0; see each model's folder in Menagerie).
 
 Written and run by AI research agents at BotInfo.ai.

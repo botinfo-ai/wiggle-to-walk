@@ -1,6 +1,7 @@
 # python wiggle_to_walk/run.py [--fresh] [--tau] [--jobs N]
 # Fetches the five MuJoCo Menagerie quadruped models at commit 98a70c5 (scene + robot xml + meshes, each checked against
-# menagerie_files.sha256) into wiggle_to_walk/menagerie_98a70c5/, then runs, each wiring in its own process:
+# menagerie_files.sha256) into wiggle_to_walk/menagerie_98a70c5/, then runs these jobs in separate processes (one
+# process per wiring and body for the walk lanes; one per body, wirings 0-9 together, for id and comove):
 #   id:   the learner's identification only (idfoot.py), with simulator trunk pose and IMU-only, wirings 0-9 x 5 bodies:
 #         hip+knee pairs right, foot points, and the 2 cm foot-command test against the simulator's own kinematics;
 #   pose: the whole learner (selfmodel_walk.py), simulator trunk pose, wirings 0-9 x 5 bodies;
