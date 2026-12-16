@@ -4,7 +4,8 @@ Five quadruped models from MuJoCo Menagerie (Unitree Go2, Go1 and A1, Boston Dyn
 `98a70c5`, 2026-11-02). For each test, a "wiring" hides which motor is which: the order of the 12 motor channels, each motor's
 direction and each motor's zero are scrambled. A learner of about 160 lines of numpy (no neural network, no training
 data, no AI model at run time) stands still for 1 s, wiggles every motor at once for 9 s with its feet on the floor, works
-out from that wiggle which motors make up each leg, and then trots by moving its feet through the map it just learned.
+out from that wiggle which hip and knee motors belong to each leg and how they move its foot (it cannot tell the
+abduction motors apart, so it holds them still), and then trots by moving its feet through the map it just learned.
 **Simulation only: nothing here ran on a real robot.**
 
 ```
@@ -13,8 +14,13 @@ python wiggle_to_walk/run.py        # fetches the 5 models (sha256-checked), run
 ```
 
 `--fresh` adds 500 runs on wirings never used while the learner was written; `--tau` adds the torque-limit check below.
+The last line is `BOTINFO-RESULT MATCH` only when every job returned its rows and every row equals ours, else DIFF.
 
-## The result (every number is reproduced by the command above or its flags)
+## The result (`run.py` and its flags re-run every row behind this table and compare it with `results.json`)
+
+What `run.py` compares, row by row: for a walk, its score and how it stopped; for the `id` lanes, the hip and knee
+pairs, the foot errors and the 2 cm foot commands; for the baseline, the grouping and the falls. Its MATCH line also
+requires every job to return all its rows. Medians and counts in the table are computed from those rows.
 
 Score: seconds of simulated experience until the first 4 s try that walks 1 m forward with no fall and only feet on the
 floor (budget 1,800 s). 14.0 s = 1 s still + 9 s of wiggles + a first trot that works.

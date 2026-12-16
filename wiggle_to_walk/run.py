@@ -92,9 +92,12 @@ def main():
     want = json.load(open(os.path.join(HERE, "results.json")))
     print("python %s, %s, numpy %s, mujoco %s; %d jobs, %d at a time" % (platform.python_version(), platform.machine(),
           __import__("numpy").__version__, __import__("mujoco").__version__, len(work), jobs), flush=True)
-    got = {}
+    got, short = {}, []
     with ThreadPoolExecutor(jobs) as ex:
         for (lane, b, s, cmd), (args, rows) in zip(work, ex.map(job, [w[3] for w in work])):
+            expect = 1 if s is not None else int(cmd[-1]) - int(cmd[-2])   # a walk job: 1 row; id and comove: one per wiring
+            if len(rows) != expect:
+                short.append((lane, b, s, len(rows), expect))
             for r in rows:
                 got.setdefault(lane, {}).setdefault(b, {})[str(r["seed"])] = r
     bad = []
@@ -129,8 +132,9 @@ def main():
                   "true-geometry map median %.1f deg" % (lane, len(fc), statistics.median(x[1] for x in fc), sum(x[1] <= 15 for x in fc),
                                                          statistics.median(x[2] for x in fc), statistics.median(x[1] for x in oc)))
     n = sum(len(v) for x in got.values() for v in x.values())
-    print("BOTINFO-RESULT %s: %d rows from %d jobs compared with results.json%s" % (
-        "MATCH" if not bad and n else "DIFF", n, len(work), "" if not bad else "; differ: %s" % bad[:10]))
+    print("BOTINFO-RESULT %s: %d rows from %d jobs compared with results.json%s%s" % (
+        "MATCH" if not bad and not short and n else "DIFF", n, len(work), "" if not bad else "; differ: %s" % bad[:10],
+        "" if not short else "; jobs with missing rows (lane, body, wiring, got, expected): %s" % short[:10]))
 
 
 if __name__ == "__main__":
