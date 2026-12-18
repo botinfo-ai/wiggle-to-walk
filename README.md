@@ -6,11 +6,14 @@ direction and each motor's zero are scrambled. A learner of about 160 lines of n
 data, no AI model at run time) stands still for 1 s, wiggles every motor at once for 9 s with its feet on the floor, works
 out from that wiggle which hip and knee motors belong to each leg and how they move its foot (it cannot tell the
 abduction motors apart, so it holds them still), and then trots by moving its feet through the map it just learned.
+The same learner then measures how it turns and walks to goals, including goals behind walls it is never told about,
+remembering where it got stuck (`run_nav.py`; its position and heading come from the simulator, see below).
 **Simulation only: nothing here ran on a real robot.**
 
 ```
 pip install -r requirements.txt
 python wiggle_to_walk/run.py        # fetches the 5 models (sha256-checked), runs wirings 0-9; last line: BOTINFO-RESULT
+python wiggle_to_walk/run_nav.py    # goals and walls (80 runs); last line: BOTINFO-RESULT
 ```
 
 `--fresh` adds 500 runs on wirings never used while the learner was written; `--tau` adds the torque-limit check below.
@@ -98,6 +101,53 @@ for all) or one number for all (`imu`), and after each try whether it fell, whet
 floor, and how far forward and sideways it went (a tape measure). In `pose` the trunk's position, velocity and
 orientation come from the simulator; in `imu` they do not (see `env_imu.py` for the noise).
 
+## Then: walking to goals, and around walls it is never told about (`run_nav.py`)
+
+**Where it is comes from the simulator.** In both lanes below, the direction and distance to the goal, the robot's own
+position and heading, and its measured speed come from the simulator's trunk position and yaw (a stand-in for a camera,
+a beacon or odometry), and its turn rate from the simulator's trunk angular velocity (a noise-free gyro). The robot
+does not work out where it is by itself. The walking learner is the `pose` one (`sm_turn.py` is `selfmodel_walk.py`
+with a turn knob added), so its wiggle fit also reads the simulator's trunk pose.
+
+1. It learns to walk exactly as in the `pose` lane (the same search; it returns at its first walk).
+2. It learns how it turns (8 tries of 4 s, 32 s): a knob k makes one side step longer than the other, either right
+   legs L(1+k) and left legs L(1-k), or the outer legs at the stride its walk test passed and the inner legs at
+   L(1-2|k|). Each way is tried at k = +-0.3 and +-0.6; a k is usable when both +k and -k ended with no fall and only
+   feet on the floor. It keeps the largest usable k (the first way on a tie) and its turn rate per unit k (least squares
+   through 0), then steers with k = bearing / (rate x 1 s), clipped to that k.
+3. `goals` lane (`nav_core.py`): 4 goals 3 m away at -90, -30, 30 and 90 degrees, one 12 s try each from the standing
+   start. Reached: trunk within 0.3 m of the goal, no fall, only feet on the floor.
+4. `walls` lane (`maze_core.py`): after step 2 it also walks straight for 4 s to measure its speed (its speed at each k
+   comes from its turn tries) and tries its stride reversed once (4 s; usable if it ended at least 0.3 m behind its
+   start with no fall and feet only). The goal is 4 m ahead. The world
+   gets walls 0.6 m high and 0.1 m thick that the learner is never told about: `wall` (2.5 m wide across its path,
+   2 m ahead), `cup` (the same wall with 1.3 m side walls, open toward the robot), `gap` (a wall across x = 2 m from
+   y = -4 to 4 m with a 1.2 m opening at a place set by the wiring). At every step it compares how far it moved and
+   turned in the last 0.6 s with what it measured for the k it is using; moving less than 30% of that (and turning less
+   than 30% of the measured turn) is a stall. It then marks a strip 0.35-0.65 m ahead of it, 0.8 m wide, as blocked on its own grid (0.2 m
+   cells), backs up for 1.2 s if its reversed stride worked, and plans a new path to the goal (Dijkstra; cells within
+   2 cells of a mark cost 8 times more); it replans every second and steers toward the first path point at least 0.8 m
+   away. Baseline `_nomem`: the same robot forgets every mark after it backs up. Reached: trunk within 0.35 m of the
+   goal within 90 s, no fall, only feet on the floor.
+
+| Lane | Go2 | Go1 | A1 | Spot | Barkour vB |
+|---|---|---|---|---|---|
+| `goals`, wirings 5010-5019 (4 goals each) | 40/40 | 29/40 | 39/40 | 8/40 | 40/40 |
+| `walls` with memory, wirings 6000-6004 (3 layouts each) | 13/15 | 4/15 | 4/15 | 1/15 | 11/15 |
+| `walls` without memory, same | 7/15 | 1/15 | 1/15 | 1/15 | 2/15 |
+
+(goals reached / tried; every wiring walked first on every body.) Per layout with memory / without, wirings 6000-6004:
+Go2 `wall` 4/3, `cup` 4/0, `gap` 5/4; Barkour vB 4/0, 4/0, 3/2. Wiring 0 was used while the wall code was written; its
+rows are in `results_walls.json` but not in the table (with memory: Go2, Barkour vB and A1 3 of 3, Go1 2 of 3, Spot 0 of 3).
+The weak bodies, as they are: Spot fell in 28 of its 40 goal tries and in 14 of its 15 wall runs with memory; A1 fell in
+10 of its 15 wall runs with memory; Go1 put something other than a foot on the floor in 11 of its 15.
+
+Forecasts written down before these wirings were run (2026-12-14 and 2026-12-15, in BotInfo's internal record, which is
+not public, so readers have only our word for the timing): `goals`, Go2+Go1+A1+Barkour vB at least 140 of 160 and Go1 at
+least 28 of 40: met (148 and 29). `walls`, Go2+Barkour vB with memory at least 24 of 30 and at least 12 more than without:
+met at its bar (24 and 15 more, against 9). An earlier version of the goal code, not in this repo, missed its forecast
+(142 of 200 goals on wirings 5000-5009 against a bar of 150); this version was written after that miss.
+
 ## Limits
 
 - Simulation only. MuJoCo's contacts are not a real floor. Go1, A1, Spot and Barkour vB are Menagerie's models with
@@ -108,6 +158,11 @@ orientation come from the simulator; in `imu` they do not (see `env_imu.py` for 
 - The trot defaults were tuned on wirings 0-2 (`pose`); wirings 0-9 include them. Wiring 1000 was seen once by a smoke
   test before the forecast for 1001-1049 was written. The IMU learner was run once on wirings 0-2 and not changed.
 - Abduction motors are never used, so the robot cannot step sideways or turn with them.
+- `run_nav.py`: the goal, the robot's position and heading, its speed and its turn rate come from the simulator (see
+  above). The planner is standard grid replanning; what is ours is putting it on a body learned from a 9 s wiggle with
+  hidden wiring, with stalls judged against what the robot measured about itself. A stall mark is a fixed strip ahead
+  of the robot, so a wall touched from the side is not marked, and a mark can cover part of an opening. One 12 s try per
+  goal, one 90 s try per wall layout.
 
 ## Reproducing it
 
@@ -115,7 +170,8 @@ orientation come from the simulator; in `imu` they do not (see `env_imu.py` for 
 first line `run.py` prints gives yours). mujoco is pinned; numpy is not. Walk rows are compared on `score_s` and `stop`
 only, and a search can branch on a last digit, so a DIFF on another OS, CPU or numpy version may be a floating-point
 difference rather than a different result. `run_learner.py` uses SIGALRM for its wall clock: Linux and macOS, not
-Windows. `results.json` was written by an earlier version of `run_learner.py` whose rows have no `sensors` and `tau`
+Windows. `run_nav.py` gave `BOTINFO-RESULT MATCH` (80 rows) from a fresh copy, models downloaded, on the same Mac and
+versions (11 min 50 s with 4 jobs); it compares whole rows, so the same floating-point caveat applies. `results.json` was written by an earlier version of `run_learner.py` whose rows have no `sensors` and `tau`
 fields; the lane name (`imu...`, `pose_taumax`) says which applied.
 
 ## Closest work we read (each from its own abstract or page, except where marked as our reading of a full text)
@@ -143,6 +199,24 @@ fields; the lane name (`imu...`, `pose_taumax`) says which applied.
   commands, on manipulators.
 - Leg calibration, e.g. Bloesch et al., ICRA 2013 ([doi](https://doi.org/10.1109/icra.2013.6630924), [abstract](https://api.openalex.org/works/doi:10.1109/icra.2013.6630924)):
   segment lengths, body dimensions, angular offsets and IMU biases fitted by nonlinear least squares.
+
+- Lumelsky and Stepanov, "Path-planning strategies for a point mobile automaton moving amidst unknown obstacles of
+  arbitrary shape", Algorithmica 1987 ([doi](https://doi.org/10.1007/bf01840369)): reaching a goal among obstacles that are
+  not known in advance (from its title; OpenAlex carries no abstract).
+- Elfes, "Using occupancy grids for mobile robot perception and navigation", Computer 1989
+  ([doi](https://doi.org/10.1109/2.30720), [abstract](https://api.openalex.org/works/doi:10.1109/2.30720)): a grid of
+  cells holding estimates of whether each is occupied, updated from sensor readings, used for navigation.
+- Koenig and Likhachev, "Fast replanning for navigation in unknown terrain", IEEE Transactions on Robotics 2005
+  ([doi](https://doi.org/10.1109/tro.2004.838026), [abstract](https://api.openalex.org/works/doi:10.1109/tro.2004.838026)):
+  repeatedly finding a shortest path to the goal as the robot learns the terrain while it moves (D* Lite). Our planner
+  plans from scratch each time.
+- Feng, Liang, Huang and Xu, "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
+  arXiv 2611.38548, 2026 ([page](https://arxiv.org/abs/2611.38548)): a navigation policy learned with a teacher that
+  sees only wall segments revealed by contact, distilled into a 32-number contact memory from proprioceptive history;
+  on a real Lite3 quadruped, with the target updated onboard from proprioception alone, 0.87 success against 0.33 for a
+  recurrent policy and 0.07 for reactive recovery. The closest work to our `walls` lane we found: it is trained, runs on
+  a real robot and updates the target from its own proprioception; ours is not trained, learns its body from a wiggle, and reads its position
+  from the simulator.
 
 What this repo adds, as far as we found: the channel order, direction and zero are all hidden; the answer comes in
 closed form from 9 s of planted wiggling (after 1 s of standing still) with no training; and the same learner walks

@@ -1,0 +1,2490 @@
+[
+ {
+  "body": "go2",
+  "seed": 0,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.37,
+    "0.3": 0.367,
+    "0.6": 0.302
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 56.9,
+   "back_ok": true,
+   "back_x": -1.94
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 30.75,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 43.28,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 56.73,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   }
+  }
+ },
+ {
+  "body": "go2",
+  "seed": 6000,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.369,
+    "0.3": 0.365,
+    "0.6": 0.299
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 57.7,
+   "back_ok": true,
+   "back_x": -1.91
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 28.74,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 1.48,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 24,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 51.68,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 6,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 28.74,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 48.05,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 11,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   }
+  }
+ },
+ {
+  "body": "go2",
+  "seed": 6001,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.379,
+    "0.3": 0.368,
+    "0.6": 0.305
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 58.9,
+   "back_ok": true,
+   "back_x": -1.86
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 34.85,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": true,
+    "t_hit": 76.87,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 20,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 44.49,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 14.65,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   }
+  }
+ },
+ {
+  "body": "go2",
+  "seed": 6002,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.381,
+    "0.3": 0.369,
+    "0.6": 0.306
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 58.5,
+   "back_ok": true,
+   "back_x": -1.87
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": 33.17,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 90,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": 50.21,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 90,
+    "bumps": 6,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 9.77,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 9.77,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   }
+  }
+ },
+ {
+  "body": "go2",
+  "seed": 6003,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.392,
+    "0.3": 0.372,
+    "0.6": 0.3
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 60.8,
+   "back_ok": true,
+   "back_x": -1.77
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 36.31,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": true,
+    "t_hit": 72.82,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 18,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 50.7,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 14.78,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 26.14,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   }
+  }
+ },
+ {
+  "body": "go2",
+  "seed": 6004,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.378,
+    "0.3": 0.368,
+    "0.6": 0.304
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 58.2,
+   "back_ok": true,
+   "back_x": -1.89
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 29.95,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": true,
+    "t_hit": 86.28,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 23,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 51.37,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.39,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 29.95,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 64.5,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 16,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 0,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.392,
+    "0.3": 0.396,
+    "0.6": 0.383
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 40.0,
+   "back_ok": true,
+   "back_x": -1.83
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 59.9,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 12,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 64.59,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 11,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 84.4,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 15,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 6000,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.317,
+    "0.3": 0.154,
+    "0.6": 0.159
+   },
+   "walk_s": 150.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 22.3,
+   "back_ok": false,
+   "back_x": 0.8
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.3,
+    "fell": false,
+    "nonfoot": 155,
+    "bumps": 13,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.3,
+    "fell": false,
+    "nonfoot": 155,
+    "bumps": 13,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 178,
+    "bumps": 50,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 178,
+    "bumps": 50,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 322,
+    "bumps": 29,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 322,
+    "bumps": 29,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 6001,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.403,
+    "0.3": 0.375,
+    "0.6": 0.205
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 41.9,
+   "back_ok": true,
+   "back_x": -1.68
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 40.11,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 68.59,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 8,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 17.8,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 6002,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.357,
+    "0.3": 0.358,
+    "0.6": 0.342
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 37.0,
+   "back_ok": true,
+   "back_x": -1.95
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 54.28,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 9,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 55.71,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 10.79,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 10.79,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 6003,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.373,
+    "0.3": 0.371,
+    "0.6": 0.316
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 39.3,
+   "back_ok": true,
+   "back_x": -1.69
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 44.89,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 6,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 53.9,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 35.13,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 76.04,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 20,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   }
+  }
+ },
+ {
+  "body": "barkour",
+  "seed": 6004,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.423,
+    "0.3": 0.326,
+    "0.6": 0.208
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 45.9,
+   "back_ok": true,
+   "back_x": -1.76
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 31.25,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 2,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 68.3,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.28,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 8,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.37,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 27,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 0,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.313,
+    "0.3": 0.162,
+    "0.6": 0.052
+   },
+   "walk_s": 42.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 41.0,
+   "back_ok": true,
+   "back_x": -1.83
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 50.68,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 3,
+    "bumps": 24,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 76.73,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 3,
+    "bumps": 24,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": 81.12,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 3,
+    "bumps": 5,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 3,
+    "bumps": 24,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 6000,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.398,
+    "0.3": 0.194,
+    "0.6": 0.13
+   },
+   "walk_s": 18.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 50.6,
+   "back_ok": true,
+   "back_x": -1.5
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.04,
+    "fell": false,
+    "nonfoot": 9,
+    "bumps": 12,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 13,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": 47.84,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 9,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 13,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 165,
+    "bumps": 12,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 13,
+    "bumps": 26,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 6001,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.29,
+    "0.3": 0.289,
+    "0.6": 0.277
+   },
+   "walk_s": 34.0,
+   "cal_s": 40.0,
+   "mode": "free",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 50.7,
+   "back_ok": true,
+   "back_x": -1.57
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": 45.31,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 181,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 217,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": 74.03,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 233,
+    "bumps": 9,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 217,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": 19.2,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 24,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.33,
+    "fell": false,
+    "nonfoot": 217,
+    "bumps": 25,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 6002,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.36,
+    "0.3": 0.173,
+    "0.6": 0.131
+   },
+   "walk_s": 58.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 46.2,
+   "back_ok": true,
+   "back_x": -1.13
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 48.35,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 29,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 72.45,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 8,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 29,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 10.99,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 10.99,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 6003,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.356,
+    "0.3": 0.208,
+    "0.6": 0.1
+   },
+   "walk_s": 26.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 50.8,
+   "back_ok": true,
+   "back_x": -1.76
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": 50.18,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 5,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 298,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": 67.8,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 9,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 263,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 33.78,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": 59.91,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 150,
+    "bumps": 14,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   }
+  }
+ },
+ {
+  "body": "go1",
+  "seed": 6004,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.424,
+    "0.3": 0.248,
+    "0.6": 0.116
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.3,
+   "rate_deg_s_per_k": 60.5,
+   "back_ok": true,
+   "back_x": -1.96
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": 25.34,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 728,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 1702,
+    "bumps": 26,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": 71.31,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 1234,
+    "bumps": 7,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": false,
+    "nonfoot": 1797,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": 21.83,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 378,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": 69.31,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 1265,
+    "bumps": 17,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 0,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.525,
+    "0.3": 0.333,
+    "0.6": 0.179
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 58.0,
+   "back_ok": true,
+   "back_x": -2.21
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 56.46,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 6,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 943,
+    "bumps": 19,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": true,
+    "t_hit": 51.3,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": false,
+    "nonfoot": 685,
+    "bumps": 25,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 17.37,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 709,
+    "bumps": 21,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 6000,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.515,
+    "0.3": 0.333,
+    "0.6": 0.178
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 52.7,
+   "back_ok": true,
+   "back_x": -2.22
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 25,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": false,
+    "nonfoot": 1344,
+    "bumps": 23,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 25,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": false,
+    "nonfoot": 1344,
+    "bumps": 23,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 25,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 463,
+    "bumps": 21,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 6001,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.53,
+    "0.3": 0.33,
+    "0.6": 0.184
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 48.6,
+   "back_ok": true,
+   "back_x": -2.15
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": 56.2,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 68,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 138,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.27,
+    "fell": true,
+    "nonfoot": 183,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 140,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 26.03,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 138,
+    "bumps": 4,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 6002,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.526,
+    "0.3": 0.33,
+    "0.6": 0.168
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 53.5,
+   "back_ok": true,
+   "back_x": -2.2
+  },
+  "runs": {
+   "wall": {
+    "hit": true,
+    "t_hit": 43.47,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": false,
+    "nonfoot": 314,
+    "bumps": 23,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 25,
+    "bumps": 4,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": false,
+    "nonfoot": 127,
+    "bumps": 24,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 7.99,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 7.99,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 6003,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.531,
+    "0.3": 0.332,
+    "0.6": 0.18
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 50.3,
+   "back_ok": true,
+   "back_x": -2.14
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 70,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 89,
+    "bumps": 21,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 70,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 89,
+    "bumps": 21,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 14.53,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 8,
+    "bumps": 7,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   }
+  }
+ },
+ {
+  "body": "a1",
+  "seed": 6004,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.522,
+    "0.3": 0.329,
+    "0.6": 0.176
+   },
+   "walk_s": 14.0,
+   "cal_s": 40.0,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 56.6,
+   "back_ok": true,
+   "back_x": -2.11
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 118,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 412,
+    "bumps": 8,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.31,
+    "fell": true,
+    "nonfoot": 114,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 412,
+    "bumps": 8,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 90,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.32,
+    "fell": true,
+    "nonfoot": 412,
+    "bumps": 8,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 0,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.622,
+    "0.3": 0.556,
+    "0.6": 0.55
+   },
+   "walk_s": 17.1,
+   "cal_s": 36.1,
+   "mode": "free",
+   "kmax": 0.3,
+   "rate_deg_s_per_k": 43.2,
+   "back_ok": true,
+   "back_x": -2.53
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 39,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 23,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 31,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 23,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 39,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 23,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": -1.4
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 6000,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.787,
+    "0.3": 0.469,
+    "0.6": 0.358
+   },
+   "walk_s": 24.8,
+   "cal_s": 35.5,
+   "mode": "inner",
+   "kmax": 0.6,
+   "rate_deg_s_per_k": 46.9,
+   "back_ok": true,
+   "back_x": -3.04
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.28
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 6001,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.694,
+    "0.3": 0.458,
+    "0.6": 0.351
+   },
+   "walk_s": 18.0,
+   "cal_s": 37.2,
+   "mode": "inner",
+   "kmax": 0.3,
+   "rate_deg_s_per_k": 49.9,
+   "back_ok": false,
+   "back_x": -1.5
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 131,
+    "bumps": 2,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 131,
+    "bumps": 2,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 63,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 63,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 131,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 131,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": -0.91
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 6002,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.302,
+    "0.3": 0.197,
+    "0.6": 0.12
+   },
+   "walk_s": 16.5,
+   "cal_s": 37.5,
+   "mode": "inner",
+   "kmax": 0.3,
+   "rate_deg_s_per_k": 7.6,
+   "back_ok": true,
+   "back_x": -0.72
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 12,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.48,
+    "fell": true,
+    "nonfoot": 664,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 12,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.48,
+    "fell": true,
+    "nonfoot": 664,
+    "bumps": 3,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": true,
+    "t_hit": 16.73,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   },
+   "gap_nomem": {
+    "hit": true,
+    "t_hit": 16.73,
+    "near_m": 0.35,
+    "fell": false,
+    "nonfoot": 0,
+    "bumps": 0,
+    "blog": null,
+    "err": null,
+    "gap_y": 0.37
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 6003,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.537
+   },
+   "walk_s": 14.0,
+   "cal_s": 31.4,
+   "mode": "free",
+   "kmax": 0.0,
+   "rate_deg_s_per_k": 0.0,
+   "back_ok": true,
+   "back_x": -2.67
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 16,
+    "bumps": 1,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.14
+   }
+  }
+ },
+ {
+  "body": "spot",
+  "seed": 6004,
+  "walk": true,
+  "cal": {
+   "v_by_k": {
+    "0.0": 0.354,
+    "0.3": 0.338,
+    "0.6": 0.351
+   },
+   "walk_s": 27.9,
+   "cal_s": 33.8,
+   "mode": "inner",
+   "kmax": 0.3,
+   "rate_deg_s_per_k": 32.7,
+   "back_ok": true,
+   "back_x": -1.56
+  },
+  "runs": {
+   "wall": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 24,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "wall_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 6,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "cup": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.47,
+    "fell": true,
+    "nonfoot": 24,
+    "bumps": 1,
+    "blog": null,
+    "err": null
+   },
+   "cup_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 28,
+    "bumps": 5,
+    "blog": null,
+    "err": null
+   },
+   "gap": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.49,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   },
+   "gap_nomem": {
+    "hit": false,
+    "t_hit": -1,
+    "near_m": 2.5,
+    "fell": true,
+    "nonfoot": 0,
+    "bumps": 2,
+    "blog": null,
+    "err": null,
+    "gap_y": 1.47
+   }
+  }
+ }
+]
