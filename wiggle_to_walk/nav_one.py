@@ -1,8 +1,11 @@
-# python nav_one.py goals|walls BODY WIRING: one run in this process, printed as one JSON row.
+# python nav_one.py goals|walls|odo BODY WIRING: one run in this process, printed as one JSON row.
 #   goals: nav_core.nav_run, the learner walks, measures its turn, then 4 goals 3 m away (results_goals.json rows);
 #   walls: maze_core, the learner walks and measures its turn, speed and reverse, then 3 layouts with walls it is never
 #          told about (a wall, a cup, a wall with a gap at a place set by the wiring), each with and without its memory
-#          of where it stalled (results_walls.json rows).
+#          of where it stalled (results_walls.json rows);
+#   odo:   nav_odo.odo_run, the same goals with NO position, heading or orientation from the simulator: the encoders-and-
+#          noisy-IMU learner (env_imu_turn.py, smi_turn.py) counts its own position and is scored by where it stopped
+#          (results_odo.json rows).
 import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -30,8 +33,12 @@ def main():
                     if nm == "gap":
                         r["gap_y"] = lay["gap_y"]
                     row["runs"][nm + ("" if memo else "_nomem")] = r
+    elif lane == "odo":
+        import env_imu_turn
+        import nav_odo
+        row = nav_odo.odo_run(env_imu_turn, open(os.path.join(HERE, "smi_turn.py")).read(), body, seed)
     else:
-        sys.exit("lane must be goals or walls")
+        sys.exit("lane must be goals, walls or odo")
     print(json.dumps(row), flush=True)
 
 

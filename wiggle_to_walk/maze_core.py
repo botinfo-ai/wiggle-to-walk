@@ -1,8 +1,8 @@
 # Goals behind walls. After the wiggle learner (sm_turn.py) learns to walk and measures its turn (nav_core.py's
 # calibration, unchanged, plus its speed at each turn setting), it also tests whether a reversed stride walks it backward (one 4 s try). Then, in a new world
 # with walls it is never told about, it walks to a goal (a beacon bearing and distance from the simulator's trunk pose,
-# a stand-in for a camera plus odometry) with a map it builds itself: when its forward progress stalls (< 4 cm along its
-# heading in 0.6 s), it marks a strip ahead of it as blocked, backs up 1.2 s (if its reversed stride walked) and plans a
+# a stand-in for a camera plus odometry) with a map it builds itself: when it stalls (in the last 0.6 s it moved less than
+# 30% of the distance, and turned less than 30% of the turn, it measured for its turn setting), it marks a strip ahead of it as blocked, backs up 1.2 s (if its reversed stride walked) and plans a
 # new path on its own grid (Dijkstra, 0.2 m cells, cost near blocked cells). Baseline "nomem": the same, but it forgets
 # every mark after backing up. Success: trunk within 0.35 m of the goal within T_RUN s, no fall, only feet on the floor.
 import heapq

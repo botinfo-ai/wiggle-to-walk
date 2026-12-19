@@ -2,7 +2,7 @@
 # L(1+k), left legs L(1-k) ("free"); or the outer legs keep the L its walk test passed and the inner legs step L(1-2|k|)
 # ("inner": the same stride difference, no leg longer than tested). Tries: each mode at k = +-0.3, +-0.6 (4 s each). A
 # (mode, k) is usable when both +k and -k report no fall and nothing but feet on the floor; the learner keeps the largest
-# usable k (free first on a tie, it walks faster), and steers that mode with k = clip(bearing / (rate * 1 s), -kmax, kmax),
+# usable k (free first on a tie), and steers that mode with k = clip(bearing / (rate * 1 s), -kmax, kmax),
 # rate = gyro yaw rate per unit k (least squares through 0 over that mode's usable tries up to kmax).
 # Before that, sm_turn.py (selfmodel_walk.py plus the turn knob; sides from the learner's own foot points) learns to walk.
 # The turn rate is read from s['gyro'], the simulator's trunk angular velocity in the body frame (noise-free). When no k is usable both ways, kmax = 0.

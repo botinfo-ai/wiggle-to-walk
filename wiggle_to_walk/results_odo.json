@@ -1,0 +1,4424 @@
+[
+ {
+  "body": "go2",
+  "seed": 7000,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 58.8,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.446,
+   "-0.3": 0.492,
+   "0.0": 0.471,
+   "0.3": 0.451,
+   "0.6": 0.431
+  },
+  "drift_deg_by_k": {
+   "-0.6": -10.1,
+   "-0.3": -5.4,
+   "0.0": -0.4,
+   "0.3": 5.0,
+   "0.6": 8.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.23,
+    "err_m": 0.086,
+    "believed": [
+     0.067,
+     -2.866
+    ],
+    "true": [
+     0.081,
+     -2.971
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.26,
+    "err_m": 0.132,
+    "believed": [
+     2.486,
+     -1.401
+    ],
+    "true": [
+     2.563,
+     -1.372
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.36,
+    "err_m": 0.257,
+    "believed": [
+     2.462,
+     1.438
+    ],
+    "true": [
+     2.367,
+     1.612
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.48,
+    "err_m": 0.239,
+    "believed": [
+     0.025,
+     2.852
+    ],
+    "true": [
+     -0.198,
+     2.867
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7001,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 58.9,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.427,
+   "-0.3": 0.452,
+   "0.0": 0.471,
+   "0.3": 0.48,
+   "0.6": 0.437
+  },
+  "drift_deg_by_k": {
+   "-0.6": -8.8,
+   "-0.3": -7.3,
+   "0.0": -3.5,
+   "0.3": 1.1,
+   "0.6": 9.5
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.48,
+    "err_m": 0.114,
+    "believed": [
+     -0.021,
+     -2.852
+    ],
+    "true": [
+     -0.09,
+     -2.931
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.4,
+    "err_m": 0.089,
+    "believed": [
+     2.449,
+     -1.489
+    ],
+    "true": [
+     2.529,
+     -1.556
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.39,
+    "err_m": 0.018,
+    "believed": [
+     2.527,
+     1.368
+    ],
+    "true": [
+     2.595,
+     1.518
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.42,
+    "err_m": 0.095,
+    "believed": [
+     0.106,
+     2.894
+    ],
+    "true": [
+     -0.065,
+     3.07
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7002,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 62.5,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.467,
+   "-0.3": 0.513,
+   "0.0": 0.518,
+   "0.3": 0.488,
+   "0.6": 0.448
+  },
+  "drift_deg_by_k": {
+   "-0.6": -10.0,
+   "-0.3": -6.1,
+   "0.0": -2.7,
+   "0.3": 2.4,
+   "0.6": 10.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.78,
+    "err_m": 0.053,
+    "believed": [
+     0.009,
+     -2.851
+    ],
+    "true": [
+     0.048,
+     -2.976
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.84,
+    "err_m": 0.071,
+    "believed": [
+     2.458,
+     -1.449
+    ],
+    "true": [
+     2.596,
+     -1.429
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.93,
+    "err_m": 0.19,
+    "believed": [
+     2.489,
+     1.397
+    ],
+    "true": [
+     2.414,
+     1.548
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.0,
+    "err_m": 0.153,
+    "believed": [
+     0.066,
+     2.866
+    ],
+    "true": [
+     -0.105,
+     2.889
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7003,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 59.3,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.435,
+   "-0.3": 0.49,
+   "0.0": 0.495,
+   "0.3": 0.486,
+   "0.6": 0.421
+  },
+  "drift_deg_by_k": {
+   "-0.6": -10.0,
+   "-0.3": -6.5,
+   "0.0": -3.2,
+   "0.3": 0.2,
+   "0.6": 9.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.15,
+    "err_m": 0.072,
+    "believed": [
+     -0.005,
+     -2.85
+    ],
+    "true": [
+     -0.013,
+     -2.93
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.1,
+    "err_m": 0.064,
+    "believed": [
+     2.452,
+     -1.468
+    ],
+    "true": [
+     2.56,
+     -1.449
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.19,
+    "err_m": 0.115,
+    "believed": [
+     2.513,
+     1.378
+    ],
+    "true": [
+     2.49,
+     1.538
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.41,
+    "err_m": 0.115,
+    "believed": [
+     0.096,
+     2.886
+    ],
+    "true": [
+     -0.112,
+     2.973
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7004,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 61.4,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.214,
+   "-0.3": 0.351,
+   "0.0": 0.507,
+   "0.3": 0.349,
+   "0.6": 0.227
+  },
+  "drift_deg_by_k": {
+   "-0.6": -7.5,
+   "-0.3": -3.0,
+   "0.0": -0.3,
+   "0.3": 2.8,
+   "0.6": 9.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.14,
+    "err_m": 0.07,
+    "believed": [
+     0.067,
+     -2.866
+    ],
+    "true": [
+     0.048,
+     -2.948
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.96,
+    "err_m": 0.161,
+    "believed": [
+     2.507,
+     -1.382
+    ],
+    "true": [
+     2.625,
+     -1.341
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.02,
+    "err_m": 0.366,
+    "believed": [
+     2.451,
+     1.47
+    ],
+    "true": [
+     2.273,
+     1.669
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.24,
+    "err_m": 0.289,
+    "believed": [
+     -0.025,
+     2.853
+    ],
+    "true": [
+     -0.246,
+     2.848
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7005,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 58.9,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.423,
+   "-0.3": 0.465,
+   "0.0": 0.465,
+   "0.3": 0.455,
+   "0.6": 0.421
+  },
+  "drift_deg_by_k": {
+   "-0.6": -9.8,
+   "-0.3": -5.9,
+   "0.0": -2.6,
+   "0.3": 1.7,
+   "0.6": 8.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.45,
+    "err_m": 0.046,
+    "believed": [
+     0.026,
+     -2.852
+    ],
+    "true": [
+     0.037,
+     -2.973
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.43,
+    "err_m": 0.083,
+    "believed": [
+     2.462,
+     -1.439
+    ],
+    "true": [
+     2.577,
+     -1.419
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.5,
+    "err_m": 0.153,
+    "believed": [
+     2.491,
+     1.396
+    ],
+    "true": [
+     2.462,
+     1.57
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.62,
+    "err_m": 0.142,
+    "believed": [
+     0.073,
+     2.87
+    ],
+    "true": [
+     -0.126,
+     2.933
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7006,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 63.2,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.47,
+   "-0.3": 0.52,
+   "0.0": 0.495,
+   "0.3": 0.467,
+   "0.6": 0.438
+  },
+  "drift_deg_by_k": {
+   "-0.6": -10.6,
+   "-0.3": -6.4,
+   "0.0": -1.5,
+   "0.3": 4.9,
+   "0.6": 10.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.85,
+    "err_m": 0.058,
+    "believed": [
+     0.051,
+     -2.859
+    ],
+    "true": [
+     0.056,
+     -3.017
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.97,
+    "err_m": 0.081,
+    "believed": [
+     2.475,
+     -1.415
+    ],
+    "true": [
+     2.622,
+     -1.422
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.09,
+    "err_m": 0.287,
+    "believed": [
+     2.468,
+     1.426
+    ],
+    "true": [
+     2.356,
+     1.653
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.1,
+    "err_m": 0.272,
+    "believed": [
+     0.035,
+     2.854
+    ],
+    "true": [
+     -0.232,
+     2.857
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7007,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 54.6,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.4,
+   "-0.3": 0.428,
+   "0.0": 0.414,
+   "0.3": 0.425,
+   "0.6": 0.412
+  },
+  "drift_deg_by_k": {
+   "-0.6": -8.6,
+   "-0.3": -5.1,
+   "0.0": -3.0,
+   "0.3": 0.4,
+   "0.6": 7.5
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.2,
+    "err_m": 0.036,
+    "believed": [
+     -0.001,
+     -2.851
+    ],
+    "true": [
+     -0.002,
+     -2.964
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.14,
+    "err_m": 0.031,
+    "believed": [
+     2.453,
+     -1.465
+    ],
+    "true": [
+     2.581,
+     -1.474
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.18,
+    "err_m": 0.047,
+    "believed": [
+     2.514,
+     1.376
+    ],
+    "true": [
+     2.553,
+     1.51
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.28,
+    "err_m": 0.057,
+    "believed": [
+     0.099,
+     2.887
+    ],
+    "true": [
+     -0.048,
+     3.031
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7008,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 55.0,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.445,
+   "-0.3": 0.455,
+   "0.0": 0.415,
+   "0.3": 0.39,
+   "0.6": 0.387
+  },
+  "drift_deg_by_k": {
+   "-0.6": -7.3,
+   "-0.3": -1.5,
+   "0.0": 5.2,
+   "0.3": 8.6,
+   "0.6": 10.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.86,
+    "err_m": 0.2,
+    "believed": [
+     0.119,
+     -2.909
+    ],
+    "true": [
+     0.2,
+     -3.015
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.87,
+    "err_m": 0.333,
+    "believed": [
+     2.546,
+     -1.36
+    ],
+    "true": [
+     2.619,
+     -1.168
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.02,
+    "err_m": 0.445,
+    "believed": [
+     2.449,
+     1.513
+    ],
+    "true": [
+     2.209,
+     1.716
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.14,
+    "err_m": 0.368,
+    "believed": [
+     -0.046,
+     2.858
+    ],
+    "true": [
+     -0.26,
+     2.74
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go2",
+  "seed": 7009,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 60.5,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.452,
+   "-0.3": 0.502,
+   "0.0": 0.502,
+   "0.3": 0.48,
+   "0.6": 0.433
+  },
+  "drift_deg_by_k": {
+   "-0.6": -10.3,
+   "-0.3": -6.1,
+   "0.0": -3.4,
+   "0.3": 1.2,
+   "0.6": 8.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.01,
+    "err_m": 0.045,
+    "believed": [
+     -0.006,
+     -2.851
+    ],
+    "true": [
+     0.005,
+     -2.955
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.03,
+    "err_m": 0.066,
+    "believed": [
+     2.452,
+     -1.467
+    ],
+    "true": [
+     2.599,
+     -1.434
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.17,
+    "err_m": 0.155,
+    "believed": [
+     2.515,
+     1.376
+    ],
+    "true": [
+     2.478,
+     1.598
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.35,
+    "err_m": 0.122,
+    "believed": [
+     0.097,
+     2.886
+    ],
+    "true": [
+     -0.121,
+     3.005
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go1",
+  "seed": 7000,
+  "walk": true,
+  "walk_s": 22.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.582
+  },
+  "drift_deg_by_k": {
+   "0.0": -0.4
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 11.398,
+    "believed": [
+     10.72,
+     -3.53
+    ],
+    "true": [
+     11.362,
+     -3.902
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 9.092,
+    "believed": [
+     10.726,
+     -3.523
+    ],
+    "true": [
+     11.37,
+     -3.89
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 10.297,
+    "believed": [
+     10.725,
+     -3.525
+    ],
+    "true": [
+     11.362,
+     -3.906
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 13.295,
+    "believed": [
+     10.721,
+     -3.534
+    ],
+    "true": [
+     11.366,
+     -3.897
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "go1",
+  "seed": 7001,
+  "walk": true,
+  "walk_s": 42.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 45.8,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.175,
+   "-0.3": 0.174,
+   "0.0": 0.377,
+   "0.3": 0.159,
+   "0.6": 0.168
+  },
+  "drift_deg_by_k": {
+   "-0.6": -6.7,
+   "-0.3": -2.3,
+   "0.0": -2.5,
+   "0.3": -0.6,
+   "0.6": 2.1
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.39,
+    "err_m": 0.172,
+    "believed": [
+     -0.022,
+     -2.852
+    ],
+    "true": [
+     -0.099,
+     -2.859
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.83,
+    "err_m": 0.24,
+    "believed": [
+     2.454,
+     -1.457
+    ],
+    "true": [
+     2.397,
+     -1.368
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.98,
+    "err_m": 0.224,
+    "believed": [
+     2.5,
+     1.387
+    ],
+    "true": [
+     2.41,
+     1.377
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.73,
+    "err_m": 0.165,
+    "believed": [
+     0.063,
+     2.864
+    ],
+    "true": [
+     -0.072,
+     2.852
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go1",
+  "seed": 7002,
+  "walk": true,
+  "walk_s": 18.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 40.4,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.13,
+   "-0.3": 0.157,
+   "0.0": 0.272,
+   "0.3": 0.161,
+   "0.6": 0.116
+  },
+  "drift_deg_by_k": {
+   "-0.6": -7.8,
+   "-0.3": -3.2,
+   "0.0": -2.4,
+   "0.3": 0.2,
+   "0.6": 7.5
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 15.19,
+    "err_m": 0.485,
+    "believed": [
+     0.02,
+     -2.852
+    ],
+    "true": [
+     0.195,
+     -2.556
+    ],
+    "fell": false,
+    "nonfoot": 18
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 13.61,
+    "err_m": 0.582,
+    "believed": [
+     2.474,
+     -1.416
+    ],
+    "true": [
+     2.298,
+     -1.002
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.58,
+    "err_m": 0.458,
+    "believed": [
+     2.5,
+     1.387
+    ],
+    "true": [
+     2.261,
+     1.191
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 15.57,
+    "err_m": 0.398,
+    "believed": [
+     0.06,
+     2.863
+    ],
+    "true": [
+     0.072,
+     2.609
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 2
+ },
+ {
+  "body": "go1",
+  "seed": 7003,
+  "walk": true,
+  "walk_s": 34.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.336
+  },
+  "drift_deg_by_k": {
+   "0.0": 1.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 8.729,
+    "believed": [
+     3.493,
+     4.44
+    ],
+    "true": [
+     3.644,
+     4.931
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 6.518,
+    "believed": [
+     3.489,
+     4.441
+    ],
+    "true": [
+     3.641,
+     4.934
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 3.593,
+    "believed": [
+     3.471,
+     4.452
+    ],
+    "true": [
+     3.621,
+     4.944
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 4.132,
+    "believed": [
+     3.498,
+     4.44
+    ],
+    "true": [
+     3.653,
+     4.93
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "go1",
+  "seed": 7004,
+  "walk": true,
+  "walk_s": 86.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 61.8,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.37,
+   "-0.3": 0.325,
+   "0.0": 0.3,
+   "0.3": 0.283,
+   "0.6": 0.28
+  },
+  "drift_deg_by_k": {
+   "-0.6": -5.2,
+   "-0.3": -2.9,
+   "0.0": -0.1,
+   "0.3": 3.1,
+   "0.6": 7.4
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.55,
+    "err_m": 0.157,
+    "believed": [
+     0.016,
+     -2.851
+    ],
+    "true": [
+     -0.147,
+     -2.946
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.74,
+    "err_m": 0.201,
+    "believed": [
+     2.461,
+     -1.44
+    ],
+    "true": [
+     2.399,
+     -1.526
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.04,
+    "err_m": 0.183,
+    "believed": [
+     2.491,
+     1.395
+    ],
+    "true": [
+     2.487,
+     1.355
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.12,
+    "err_m": 0.093,
+    "believed": [
+     0.06,
+     2.863
+    ],
+    "true": [
+     0.037,
+     2.915
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go1",
+  "seed": 7005,
+  "walk": true,
+  "walk_s": 86.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 44.0,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.143,
+   "-0.3": 0.244,
+   "0.0": 0.351,
+   "0.3": 0.244,
+   "0.6": 0.109
+  },
+  "drift_deg_by_k": {
+   "-0.6": -8.1,
+   "-0.3": 0.4,
+   "0.0": 1.1,
+   "0.3": 3.3,
+   "0.6": 9.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.94,
+    "err_m": 0.109,
+    "believed": [
+     0.075,
+     -2.87
+    ],
+    "true": [
+     0.06,
+     -3.091
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.3,
+    "err_m": 0.162,
+    "believed": [
+     2.514,
+     -1.376
+    ],
+    "true": [
+     2.735,
+     -1.413
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.12,
+    "err_m": 0.227,
+    "believed": [
+     2.45,
+     1.479
+    ],
+    "true": [
+     2.487,
+     1.699
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.45,
+    "err_m": 0.376,
+    "believed": [
+     -0.044,
+     2.857
+    ],
+    "true": [
+     -0.374,
+     2.96
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "go1",
+  "seed": 7006,
+  "walk": true,
+  "walk_s": 126.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 45.8,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.122,
+   "0.0": 0.317,
+   "0.3": 0.18,
+   "0.6": 0.13
+  },
+  "drift_deg_by_k": {
+   "-0.6": -13.7,
+   "0.0": -1.6,
+   "0.3": -2.0,
+   "0.6": 6.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.54,
+    "err_m": 0.478,
+    "believed": [
+     -0.026,
+     -2.853
+    ],
+    "true": [
+     0.033,
+     -2.523
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 11.0,
+    "err_m": 0.535,
+    "believed": [
+     2.453,
+     -1.461
+    ],
+    "true": [
+     2.194,
+     -1.149
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.42,
+    "err_m": 0.296,
+    "believed": [
+     2.524,
+     1.37
+    ],
+    "true": [
+     2.472,
+     1.233
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 14.03,
+    "err_m": 0.209,
+    "believed": [
+     0.086,
+     2.877
+    ],
+    "true": [
+     0.144,
+     2.848
+    ],
+    "fell": false,
+    "nonfoot": 9
+   }
+  ],
+  "hits": 2
+ },
+ {
+  "body": "go1",
+  "seed": 7007,
+  "walk": false,
+  "hits": 0,
+  "goals": []
+ },
+ {
+  "body": "go1",
+  "seed": 7008,
+  "walk": false,
+  "hits": 0,
+  "goals": []
+ },
+ {
+  "body": "go1",
+  "seed": 7009,
+  "walk": false,
+  "hits": 0,
+  "goals": []
+ },
+ {
+  "body": "a1",
+  "seed": 7000,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 54.3,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.182,
+   "-0.3": 0.3,
+   "0.0": 0.417,
+   "0.3": 0.297,
+   "0.6": 0.177
+  },
+  "drift_deg_by_k": {
+   "-0.6": -19.4,
+   "-0.3": -2.7,
+   "0.0": 0.2,
+   "0.3": 4.4,
+   "0.6": 17.3
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.34,
+    "err_m": 0.065,
+    "believed": [
+     0.049,
+     -2.859
+    ],
+    "true": [
+     0.055,
+     -2.966
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.04,
+    "err_m": 0.184,
+    "believed": [
+     2.492,
+     -1.394
+    ],
+    "true": [
+     2.685,
+     -1.338
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.92,
+    "err_m": 0.238,
+    "believed": [
+     2.457,
+     1.453
+    ],
+    "true": [
+     2.413,
+     1.65
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.44,
+    "err_m": 0.353,
+    "believed": [
+     -0.013,
+     2.851
+    ],
+    "true": [
+     -0.335,
+     2.887
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7001,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 52.9,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.2,
+   "-0.3": 0.307,
+   "0.0": 0.445,
+   "0.3": 0.31,
+   "0.6": 0.188
+  },
+  "drift_deg_by_k": {
+   "-0.6": -21.1,
+   "-0.3": -5.1,
+   "0.0": -2.7,
+   "0.3": 2.8,
+   "0.6": 21.0
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.75,
+    "err_m": 0.3,
+    "believed": [
+     -0.023,
+     -2.853
+    ],
+    "true": [
+     -0.212,
+     -2.788
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.41,
+    "err_m": 0.121,
+    "believed": [
+     2.455,
+     -1.458
+    ],
+    "true": [
+     2.48,
+     -1.523
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.49,
+    "err_m": 0.141,
+    "believed": [
+     2.496,
+     1.39
+    ],
+    "true": [
+     2.495,
+     1.405
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.19,
+    "err_m": 0.226,
+    "believed": [
+     0.059,
+     2.862
+    ],
+    "true": [
+     -0.122,
+     2.81
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7002,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 50.6,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.198,
+   "-0.3": 0.337,
+   "0.0": 0.478,
+   "0.3": 0.334,
+   "0.6": 0.209
+  },
+  "drift_deg_by_k": {
+   "-0.6": -20.0,
+   "-0.3": -5.4,
+   "0.0": -1.3,
+   "0.3": 4.9,
+   "0.6": 6.5
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.2,
+    "err_m": 0.121,
+    "believed": [
+     0.016,
+     -2.852
+    ],
+    "true": [
+     -0.049,
+     -2.889
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.93,
+    "err_m": 0.167,
+    "believed": [
+     2.475,
+     -1.415
+    ],
+    "true": [
+     2.604,
+     -1.333
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.86,
+    "err_m": 0.243,
+    "believed": [
+     2.469,
+     1.425
+    ],
+    "true": [
+     2.385,
+     1.617
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 9.95,
+    "err_m": 0.623,
+    "believed": [
+     0.031,
+     2.853
+    ],
+    "true": [
+     -0.536,
+     2.683
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 3
+ },
+ {
+  "body": "a1",
+  "seed": 7003,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 53.0,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.215,
+   "-0.3": 0.322,
+   "0.0": 0.427,
+   "0.3": 0.297,
+   "0.6": 0.188
+  },
+  "drift_deg_by_k": {
+   "-0.6": -18.8,
+   "-0.3": -4.8,
+   "0.0": 1.2,
+   "0.3": 5.6,
+   "0.6": 24.8
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.85,
+    "err_m": 0.098,
+    "believed": [
+     0.043,
+     -2.857
+    ],
+    "true": [
+     0.056,
+     -2.92
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.58,
+    "err_m": 0.213,
+    "believed": [
+     2.486,
+     -1.401
+    ],
+    "true": [
+     2.602,
+     -1.287
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.61,
+    "err_m": 0.282,
+    "believed": [
+     2.459,
+     1.444
+    ],
+    "true": [
+     2.338,
+     1.609
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.22,
+    "err_m": 0.465,
+    "believed": [
+     -0.006,
+     2.851
+    ],
+    "true": [
+     -0.389,
+     2.747
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7004,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 54.8,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.2,
+   "-0.3": 0.333,
+   "0.0": 0.478,
+   "0.3": 0.331,
+   "0.6": 0.193
+  },
+  "drift_deg_by_k": {
+   "-0.6": -20.1,
+   "-0.3": -5.0,
+   "0.0": -2.5,
+   "0.3": 4.2,
+   "0.6": 18.0
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.05,
+    "err_m": 0.039,
+    "believed": [
+     0.0,
+     -2.85
+    ],
+    "true": [
+     -0.006,
+     -2.962
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.8,
+    "err_m": 0.037,
+    "believed": [
+     2.461,
+     -1.441
+    ],
+    "true": [
+     2.598,
+     -1.463
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.99,
+    "err_m": 0.199,
+    "believed": [
+     2.494,
+     1.392
+    ],
+    "true": [
+     2.404,
+     1.454
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.7,
+    "err_m": 0.243,
+    "believed": [
+     0.057,
+     2.861
+    ],
+    "true": [
+     -0.175,
+     2.832
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7005,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 46.3,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.191,
+   "-0.3": 0.282,
+   "0.0": 0.387,
+   "0.3": 0.28,
+   "0.6": 0.185
+  },
+  "drift_deg_by_k": {
+   "-0.6": -21.9,
+   "-0.3": -1.8,
+   "0.0": 2.1,
+   "0.3": 3.5,
+   "0.6": 24.5
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.17,
+    "err_m": 0.097,
+    "believed": [
+     0.06,
+     -2.863
+    ],
+    "true": [
+     0.073,
+     -2.936
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.68,
+    "err_m": 0.196,
+    "believed": [
+     2.499,
+     -1.388
+    ],
+    "true": [
+     2.656,
+     -1.313
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.58,
+    "err_m": 0.275,
+    "believed": [
+     2.453,
+     1.462
+    ],
+    "true": [
+     2.385,
+     1.674
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.24,
+    "err_m": 0.395,
+    "believed": [
+     -0.025,
+     2.852
+    ],
+    "true": [
+     -0.36,
+     2.836
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7006,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 56.3,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.198,
+   "-0.3": 0.34,
+   "0.0": 0.488,
+   "0.3": 0.329,
+   "0.6": 0.182
+  },
+  "drift_deg_by_k": {
+   "-0.6": -21.9,
+   "-0.3": -5.3,
+   "0.0": -1.7,
+   "0.3": 4.9,
+   "0.6": 20.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.88,
+    "err_m": 0.061,
+    "believed": [
+     0.003,
+     -2.851
+    ],
+    "true": [
+     -0.014,
+     -2.941
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.64,
+    "err_m": 0.032,
+    "believed": [
+     2.464,
+     -1.435
+    ],
+    "true": [
+     2.567,
+     -1.491
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.65,
+    "err_m": 0.099,
+    "believed": [
+     2.48,
+     1.408
+    ],
+    "true": [
+     2.503,
+     1.526
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.33,
+    "err_m": 0.293,
+    "believed": [
+     0.035,
+     2.855
+    ],
+    "true": [
+     -0.236,
+     2.826
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7007,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 43.0,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.177,
+   "-0.3": 0.261,
+   "0.0": 0.346,
+   "0.3": 0.269,
+   "0.6": 0.175
+  },
+  "drift_deg_by_k": {
+   "-0.6": -20.9,
+   "-0.3": -0.1,
+   "0.0": 3.4,
+   "0.3": 4.4,
+   "0.6": 26.1
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.09,
+    "err_m": 0.171,
+    "believed": [
+     0.067,
+     -2.866
+    ],
+    "true": [
+     0.132,
+     -2.891
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.6,
+    "err_m": 0.25,
+    "believed": [
+     2.506,
+     -1.382
+    ],
+    "true": [
+     2.662,
+     -1.259
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.52,
+    "err_m": 0.337,
+    "believed": [
+     2.451,
+     1.475
+    ],
+    "true": [
+     2.333,
+     1.708
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.23,
+    "err_m": 0.444,
+    "believed": [
+     -0.035,
+     2.854
+    ],
+    "true": [
+     -0.382,
+     2.775
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7008,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 43.2,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.154,
+   "-0.3": 0.246,
+   "0.0": 0.367,
+   "0.3": 0.264,
+   "0.6": 0.17
+  },
+  "drift_deg_by_k": {
+   "-0.6": -22.2,
+   "-0.3": 1.2,
+   "0.0": 2.4,
+   "0.3": 1.9,
+   "0.6": 25.3
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.53,
+    "err_m": 0.166,
+    "believed": [
+     0.077,
+     -2.871
+    ],
+    "true": [
+     0.132,
+     -2.899
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.86,
+    "err_m": 0.272,
+    "believed": [
+     2.515,
+     -1.375
+    ],
+    "true": [
+     2.649,
+     -1.233
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.59,
+    "err_m": 0.335,
+    "believed": [
+     2.449,
+     1.485
+    ],
+    "true": [
+     2.324,
+     1.693
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.17,
+    "err_m": 0.426,
+    "believed": [
+     -0.046,
+     2.858
+    ],
+    "true": [
+     -0.36,
+     2.771
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "a1",
+  "seed": 7009,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 57.0,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.216,
+   "-0.3": 0.329,
+   "0.0": 0.473,
+   "0.3": 0.331,
+   "0.6": 0.193
+  },
+  "drift_deg_by_k": {
+   "-0.6": -17.7,
+   "-0.3": -4.3,
+   "0.0": -1.8,
+   "0.3": 4.3,
+   "0.6": 17.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.13,
+    "err_m": 0.093,
+    "believed": [
+     0.013,
+     -2.851
+    ],
+    "true": [
+     -0.064,
+     -2.932
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.0,
+    "err_m": 0.103,
+    "believed": [
+     2.476,
+     -1.414
+    ],
+    "true": [
+     2.611,
+     -1.398
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 6.82,
+    "err_m": 0.173,
+    "believed": [
+     2.472,
+     1.42
+    ],
+    "true": [
+     2.453,
+     1.594
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.37,
+    "err_m": 0.279,
+    "believed": [
+     0.031,
+     2.853
+    ],
+    "true": [
+     -0.247,
+     2.869
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "spot",
+  "seed": 7000,
+  "walk": true,
+  "walk_s": 17.1,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 22.7,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.394,
+   "-0.3": 0.355,
+   "0.0": 0.381,
+   "0.3": 0.381,
+   "0.6": 0.417
+  },
+  "drift_deg_by_k": {
+   "-0.6": 3.4,
+   "-0.3": -3.2,
+   "0.0": -4.4,
+   "0.3": -2.8,
+   "0.6": -4.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.749,
+    "believed": [
+     1.63,
+     -1.439
+    ],
+    "true": [
+     2.204,
+     -1.357
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.93,
+    "err_m": 0.307,
+    "believed": [
+     2.45,
+     -1.476
+    ],
+    "true": [
+     2.348,
+     -1.321
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 7.8,
+    "err_m": 0.268,
+    "believed": [
+     2.549,
+     1.359
+    ],
+    "true": [
+     2.385,
+     1.337
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.096,
+    "believed": [
+     -0.893,
+     4.312
+    ],
+    "true": [
+     -0.944,
+     4.872
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 2
+ },
+ {
+  "body": "spot",
+  "seed": 7001,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 34.1,
+  "rate_deg_s_per_k": 35.6,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.413,
+   "-0.3": 0.386,
+   "0.0": 0.591,
+   "0.6": 0.334
+  },
+  "drift_deg_by_k": {
+   "-0.6": -18.6,
+   "-0.3": -7.2,
+   "0.0": -1.9,
+   "0.6": 7.0
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.474,
+    "believed": [
+     0.376,
+     -1.371
+    ],
+    "true": [
+     1.212,
+     -0.843
+    ],
+    "fell": true,
+    "nonfoot": 27
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": true,
+    "t_stop": 6.77,
+    "err_m": 1.362,
+    "believed": [
+     2.488,
+     -1.398
+    ],
+    "true": [
+     3.272,
+     -0.317
+    ],
+    "fell": false,
+    "nonfoot": 79
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.56,
+    "believed": [
+     1.133,
+     0.55
+    ],
+    "true": [
+     1.109,
+     1.035
+    ],
+    "fell": true,
+    "nonfoot": 37
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 3.054,
+    "believed": [
+     0.693,
+     0.936
+    ],
+    "true": [
+     1.756,
+     0.501
+    ],
+    "fell": true,
+    "nonfoot": 73
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "spot",
+  "seed": 7002,
+  "walk": true,
+  "walk_s": 28.1,
+  "cal_s": 29.0,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.979
+  },
+  "drift_deg_by_k": {
+   "0.0": -5.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 3.659,
+    "believed": [
+     3.4,
+     -0.725
+    ],
+    "true": [
+     2.692,
+     -0.521
+    ],
+    "fell": true,
+    "nonfoot": 17
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.79,
+    "believed": [
+     4.68,
+     -0.674
+    ],
+    "true": [
+     4.102,
+     -0.529
+    ],
+    "fell": true,
+    "nonfoot": 14
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 5.991,
+    "believed": [
+     8.152,
+     -0.97
+    ],
+    "true": [
+     8.38,
+     -0.069
+    ],
+    "fell": true,
+    "nonfoot": 46
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 7.744,
+    "believed": [
+     8.217,
+     -1.393
+    ],
+    "true": [
+     7.219,
+     0.196
+    ],
+    "fell": true,
+    "nonfoot": 188
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "spot",
+  "seed": 7003,
+  "walk": true,
+  "walk_s": 32.3,
+  "cal_s": 36.2,
+  "rate_deg_s_per_k": 43.6,
+  "kmax": 0.3,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.3": 0.455,
+   "0.0": 0.534,
+   "0.3": 0.545
+  },
+  "drift_deg_by_k": {
+   "-0.3": -7.1,
+   "0.0": -3.8,
+   "0.3": 0.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.853,
+    "believed": [
+     -2.574,
+     -2.528
+    ],
+    "true": [
+     -2.852,
+     -3.075
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.96,
+    "err_m": 0.138,
+    "believed": [
+     2.454,
+     -1.461
+    ],
+    "true": [
+     2.467,
+     -1.458
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.74,
+    "err_m": 0.046,
+    "believed": [
+     2.543,
+     1.361
+    ],
+    "true": [
+     2.603,
+     1.546
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.726,
+    "believed": [
+     -1.91,
+     4.91
+    ],
+    "true": [
+     -1.854,
+     4.998
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 2
+ },
+ {
+  "body": "spot",
+  "seed": 7004,
+  "walk": true,
+  "walk_s": 37.2,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 22.2,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.249,
+   "-0.3": 0.3,
+   "0.0": 0.31,
+   "0.3": 0.278,
+   "0.6": 0.317
+  },
+  "drift_deg_by_k": {
+   "-0.6": -3.0,
+   "-0.3": 7.7,
+   "0.0": 3.8,
+   "0.3": -2.4,
+   "0.6": -1.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.624,
+    "believed": [
+     1.077,
+     -1.356
+    ],
+    "true": [
+     1.365,
+     -0.759
+    ],
+    "fell": true,
+    "nonfoot": 73
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.41,
+    "err_m": 0.2,
+    "believed": [
+     2.483,
+     -1.404
+    ],
+    "true": [
+     2.613,
+     -1.699
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.09,
+    "err_m": 0.197,
+    "believed": [
+     2.467,
+     1.428
+    ],
+    "true": [
+     2.781,
+     1.427
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.879,
+    "believed": [
+     1.186,
+     1.612
+    ],
+    "true": [
+     0.417,
+     1.168
+    ],
+    "fell": true,
+    "nonfoot": 30
+   }
+  ],
+  "hits": 2
+ },
+ {
+  "body": "spot",
+  "seed": 7005,
+  "walk": true,
+  "walk_s": 19.7,
+  "cal_s": 32.5,
+  "rate_deg_s_per_k": 49.7,
+  "kmax": 0.3,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.3": 0.45,
+   "0.0": 0.574,
+   "0.3": 0.573
+  },
+  "drift_deg_by_k": {
+   "-0.3": 1.3,
+   "0.0": -2.3,
+   "0.3": 5.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 3.431,
+    "believed": [
+     2.058,
+     -1.202
+    ],
+    "true": [
+     2.763,
+     -0.965
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 5.94,
+    "err_m": 0.153,
+    "believed": [
+     2.469,
+     -1.423
+    ],
+    "true": [
+     2.461,
+     -1.569
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 0.756,
+    "believed": [
+     2.328,
+     1.157
+    ],
+    "true": [
+     1.887,
+     1.244
+    ],
+    "fell": true,
+    "nonfoot": 31
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.247,
+    "believed": [
+     2.462,
+     3.001
+    ],
+    "true": [
+     2.236,
+     2.772
+    ],
+    "fell": true,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 1
+ },
+ {
+  "body": "spot",
+  "seed": 7006,
+  "walk": true,
+  "walk_s": 18.6,
+  "cal_s": 31.1,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.549
+  },
+  "drift_deg_by_k": {
+   "0.0": 5.3
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 4.894,
+    "believed": [
+     2.606,
+     1.062
+    ],
+    "true": [
+     2.851,
+     0.978
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 5.727,
+    "believed": [
+     4.113,
+     3.543
+    ],
+    "true": [
+     5.247,
+     3.577
+    ],
+    "fell": true,
+    "nonfoot": 133
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 0.49,
+    "believed": [
+     3.117,
+     1.307
+    ],
+    "true": [
+     2.976,
+     1.188
+    ],
+    "fell": true,
+    "nonfoot": 64
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 3.03,
+    "believed": [
+     2.404,
+     1.244
+    ],
+    "true": [
+     2.71,
+     1.644
+    ],
+    "fell": true,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "spot",
+  "seed": 7007,
+  "walk": true,
+  "walk_s": 37.3,
+  "cal_s": 31.0,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.406
+  },
+  "drift_deg_by_k": {
+   "0.0": 15.3
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.779,
+    "believed": [
+     1.664,
+     0.211
+    ],
+    "true": [
+     1.277,
+     -0.532
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.245,
+    "believed": [
+     1.638,
+     0.25
+    ],
+    "true": [
+     1.59,
+     -0.769
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.418,
+    "believed": [
+     2.323,
+     0.216
+    ],
+    "true": [
+     2.327,
+     0.108
+    ],
+    "fell": true,
+    "nonfoot": 137
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 4.057,
+    "believed": [
+     2.016,
+     0.22
+    ],
+    "true": [
+     2.614,
+     -0.102
+    ],
+    "fell": true,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "spot",
+  "seed": 7008,
+  "walk": true,
+  "walk_s": 25.7,
+  "cal_s": 27.3,
+  "rate_deg_s_per_k": 67.9,
+  "kmax": 0.3,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.3": 0.579,
+   "0.0": 0.933,
+   "0.3": 0.662
+  },
+  "drift_deg_by_k": {
+   "-0.3": 21.9,
+   "0.0": 1.6,
+   "0.3": 3.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 2.105,
+    "believed": [
+     1.976,
+     -0.391
+    ],
+    "true": [
+     1.493,
+     -1.516
+    ],
+    "fell": true,
+    "nonfoot": 3
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 0.857,
+    "believed": [
+     1.694,
+     -0.036
+    ],
+    "true": [
+     1.976,
+     -0.911
+    ],
+    "fell": true,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 3.96,
+    "err_m": 0.285,
+    "believed": [
+     2.493,
+     1.393
+    ],
+    "true": [
+     2.879,
+     1.452
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 1.57,
+    "believed": [
+     -1.655,
+     3.989
+    ],
+    "true": [
+     -1.54,
+     3.305
+    ],
+    "fell": true,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 1
+ },
+ {
+  "body": "spot",
+  "seed": 7009,
+  "walk": true,
+  "walk_s": 21.0,
+  "cal_s": 31.2,
+  "rate_deg_s_per_k": 0.0,
+  "kmax": 0.0,
+  "turn_mode": "free",
+  "v_by_k": {
+   "0.0": 0.585
+  },
+  "drift_deg_by_k": {
+   "0.0": -0.4
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 9.644,
+    "believed": [
+     9.497,
+     -5.175
+    ],
+    "true": [
+     9.228,
+     -5.803
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 8.174,
+    "believed": [
+     10.124,
+     -4.414
+    ],
+    "true": [
+     9.99,
+     -4.991
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 9.954,
+    "believed": [
+     9.16,
+     -5.565
+    ],
+    "true": [
+     8.906,
+     -6.2
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": false,
+    "stopped": false,
+    "t_stop": -1,
+    "err_m": 5.404,
+    "believed": [
+     5.875,
+     0.678
+    ],
+    "true": [
+     5.067,
+     1.122
+    ],
+    "fell": true,
+    "nonfoot": 25
+   }
+  ],
+  "hits": 0
+ },
+ {
+  "body": "barkour",
+  "seed": 7000,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 28.0,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.263,
+   "-0.3": 0.34,
+   "0.0": 0.327,
+   "0.3": 0.315,
+   "0.6": 0.309
+  },
+  "drift_deg_by_k": {
+   "-0.6": 3.9,
+   "-0.3": 3.1,
+   "0.0": 1.3,
+   "0.3": -0.7,
+   "0.6": -2.4
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.43,
+    "err_m": 0.182,
+    "believed": [
+     0.094,
+     -2.884
+    ],
+    "true": [
+     -0.157,
+     -3.092
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.51,
+    "err_m": 0.141,
+    "believed": [
+     2.486,
+     -1.401
+    ],
+    "true": [
+     2.539,
+     -1.628
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.28,
+    "err_m": 0.07,
+    "believed": [
+     2.473,
+     1.418
+    ],
+    "true": [
+     2.66,
+     1.533
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.35,
+    "err_m": 0.197,
+    "believed": [
+     0.072,
+     2.869
+    ],
+    "true": [
+     -0.047,
+     3.191
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7001,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 27.9,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.229,
+   "-0.3": 0.359,
+   "0.0": 0.349,
+   "0.3": 0.339,
+   "0.6": 0.267
+  },
+  "drift_deg_by_k": {
+   "-0.6": 11.0,
+   "-0.3": 3.0,
+   "0.0": 3.0,
+   "0.3": -1.4,
+   "0.6": -1.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.04,
+    "err_m": 0.293,
+    "believed": [
+     0.096,
+     -2.884
+    ],
+    "true": [
+     -0.235,
+     -2.824
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.44,
+    "err_m": 0.25,
+    "believed": [
+     2.5,
+     -1.387
+    ],
+    "true": [
+     2.379,
+     -1.62
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.17,
+    "err_m": 0.078,
+    "believed": [
+     2.467,
+     1.428
+    ],
+    "true": [
+     2.672,
+     1.473
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.52,
+    "err_m": 0.374,
+    "believed": [
+     0.076,
+     2.871
+    ],
+    "true": [
+     0.063,
+     3.369
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7002,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 31.8,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.34,
+   "-0.3": 0.325,
+   "0.0": 0.316,
+   "0.3": 0.311,
+   "0.6": 0.305
+  },
+  "drift_deg_by_k": {
+   "-0.6": 3.0,
+   "-0.3": 3.3,
+   "0.0": 1.9,
+   "0.3": -1.1,
+   "0.6": -1.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.1,
+    "err_m": 0.228,
+    "believed": [
+     0.108,
+     -2.897
+    ],
+    "true": [
+     -0.188,
+     -3.129
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.32,
+    "err_m": 0.144,
+    "believed": [
+     2.502,
+     -1.386
+    ],
+    "true": [
+     2.52,
+     -1.621
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.5,
+    "err_m": 0.009,
+    "believed": [
+     2.46,
+     1.441
+    ],
+    "true": [
+     2.59,
+     1.496
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.43,
+    "err_m": 0.157,
+    "believed": [
+     0.051,
+     2.859
+    ],
+    "true": [
+     -0.048,
+     3.15
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7003,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 34.3,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.305,
+   "-0.3": 0.304,
+   "0.0": 0.304,
+   "0.3": 0.306,
+   "0.6": 0.331
+  },
+  "drift_deg_by_k": {
+   "-0.6": 1.8,
+   "-0.3": 1.3,
+   "0.0": -0.3,
+   "0.3": -2.5,
+   "0.6": -0.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.68,
+    "err_m": 0.201,
+    "believed": [
+     0.08,
+     -2.874
+    ],
+    "true": [
+     -0.07,
+     -3.189
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.81,
+    "err_m": 0.047,
+    "believed": [
+     2.48,
+     -1.408
+    ],
+    "true": [
+     2.575,
+     -1.541
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.65,
+    "err_m": 0.112,
+    "believed": [
+     2.474,
+     1.416
+    ],
+    "true": [
+     2.547,
+     1.599
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.93,
+    "err_m": 0.186,
+    "believed": [
+     0.075,
+     2.87
+    ],
+    "true": [
+     -0.128,
+     3.134
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7004,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 38.1,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.332,
+   "-0.3": 0.33,
+   "0.0": 0.329,
+   "0.3": 0.336,
+   "0.6": 0.351
+  },
+  "drift_deg_by_k": {
+   "-0.6": 1.8,
+   "-0.3": 2.4,
+   "0.0": 0.6,
+   "0.3": -0.8,
+   "0.6": 1.6
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.82,
+    "err_m": 0.223,
+    "believed": [
+     0.106,
+     -2.895
+    ],
+    "true": [
+     -0.091,
+     -3.203
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.12,
+    "err_m": 0.048,
+    "believed": [
+     2.508,
+     -1.381
+    ],
+    "true": [
+     2.589,
+     -1.547
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.95,
+    "err_m": 0.118,
+    "believed": [
+     2.459,
+     1.445
+    ],
+    "true": [
+     2.541,
+     1.603
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.83,
+    "err_m": 0.22,
+    "believed": [
+     0.038,
+     2.855
+    ],
+    "true": [
+     -0.171,
+     3.138
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7005,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 31.3,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.201,
+   "-0.3": 0.353,
+   "0.0": 0.35,
+   "0.3": 0.347,
+   "0.6": 0.346
+  },
+  "drift_deg_by_k": {
+   "-0.6": 5.5,
+   "-0.3": 2.9,
+   "0.0": 2.9,
+   "0.3": -0.1,
+   "0.6": 0.7
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.33,
+    "err_m": 0.287,
+    "believed": [
+     0.1,
+     -2.888
+    ],
+    "true": [
+     -0.19,
+     -3.215
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.57,
+    "err_m": 0.147,
+    "believed": [
+     2.515,
+     -1.376
+    ],
+    "true": [
+     2.519,
+     -1.624
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.55,
+    "err_m": 0.037,
+    "believed": [
+     2.455,
+     1.458
+    ],
+    "true": [
+     2.631,
+     1.518
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.99,
+    "err_m": 0.232,
+    "believed": [
+     0.035,
+     2.854
+    ],
+    "true": [
+     -0.113,
+     3.203
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7006,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 31.3,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.32,
+   "-0.3": 0.35,
+   "0.0": 0.346,
+   "0.3": 0.351,
+   "0.6": 0.25
+  },
+  "drift_deg_by_k": {
+   "-0.6": 3.1,
+   "-0.3": 3.2,
+   "0.0": 3.3,
+   "0.3": 0.9,
+   "0.6": -1.9
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.87,
+    "err_m": 0.364,
+    "believed": [
+     0.106,
+     -2.894
+    ],
+    "true": [
+     -0.234,
+     -3.278
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 8.84,
+    "err_m": 0.175,
+    "believed": [
+     2.507,
+     -1.382
+    ],
+    "true": [
+     2.5,
+     -1.645
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.04,
+    "err_m": 0.04,
+    "believed": [
+     2.458,
+     1.447
+    ],
+    "true": [
+     2.569,
+     1.473
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.55,
+    "err_m": 0.114,
+    "believed": [
+     0.039,
+     2.855
+    ],
+    "true": [
+     -0.058,
+     3.098
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7007,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 36.1,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.339,
+   "-0.3": 0.328,
+   "0.0": 0.317,
+   "0.3": 0.313,
+   "0.6": 0.296
+  },
+  "drift_deg_by_k": {
+   "-0.6": 1.2,
+   "-0.3": 0.4,
+   "0.0": -0.1,
+   "0.3": -1.6,
+   "0.6": -0.1
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.64,
+    "err_m": 0.214,
+    "believed": [
+     0.069,
+     -2.867
+    ],
+    "true": [
+     -0.133,
+     -3.168
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.28,
+    "err_m": 0.082,
+    "believed": [
+     2.474,
+     -1.417
+    ],
+    "true": [
+     2.567,
+     -1.577
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.51,
+    "err_m": 0.068,
+    "believed": [
+     2.482,
+     1.405
+    ],
+    "true": [
+     2.537,
+     1.53
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.15,
+    "err_m": 0.249,
+    "believed": [
+     0.075,
+     2.87
+    ],
+    "true": [
+     -0.078,
+     3.236
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7008,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 36.1,
+  "kmax": 0.6,
+  "turn_mode": "free",
+  "v_by_k": {
+   "-0.6": 0.315,
+   "-0.3": 0.294,
+   "0.0": 0.278,
+   "0.3": 0.267,
+   "0.6": 0.236
+  },
+  "drift_deg_by_k": {
+   "-0.6": 1.4,
+   "-0.3": 0.8,
+   "0.0": -0.4,
+   "0.3": -1.4,
+   "0.6": 2.0
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.57,
+    "err_m": 0.21,
+    "believed": [
+     0.054,
+     -2.86
+    ],
+    "true": [
+     -0.126,
+     -3.168
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.47,
+    "err_m": 0.093,
+    "believed": [
+     2.47,
+     -1.424
+    ],
+    "true": [
+     2.602,
+     -1.593
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.91,
+    "err_m": 0.061,
+    "believed": [
+     2.482,
+     1.406
+    ],
+    "true": [
+     2.567,
+     1.552
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 13.58,
+    "err_m": 0.267,
+    "believed": [
+     0.064,
+     2.865
+    ],
+    "true": [
+     -0.039,
+     3.264
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ },
+ {
+  "body": "barkour",
+  "seed": 7009,
+  "walk": true,
+  "walk_s": 14.0,
+  "cal_s": 37.0,
+  "rate_deg_s_per_k": 43.2,
+  "kmax": 0.6,
+  "turn_mode": "inner",
+  "v_by_k": {
+   "-0.6": 0.069,
+   "-0.3": 0.209,
+   "0.0": 0.371,
+   "0.3": 0.228,
+   "0.6": 0.087
+  },
+  "drift_deg_by_k": {
+   "-0.6": 2.1,
+   "-0.3": 3.9,
+   "0.0": 4.0,
+   "0.3": 0.5,
+   "0.6": 8.2
+  },
+  "goals": [
+   {
+    "bearing": -90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 12.78,
+    "err_m": 0.194,
+    "believed": [
+     0.082,
+     -2.875
+    ],
+    "true": [
+     -0.167,
+     -3.097
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": -30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 10.38,
+    "err_m": 0.163,
+    "believed": [
+     2.523,
+     -1.371
+    ],
+    "true": [
+     2.562,
+     -1.659
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 30.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 9.57,
+    "err_m": 0.076,
+    "believed": [
+     2.451,
+     1.472
+    ],
+    "true": [
+     2.616,
+     1.426
+    ],
+    "fell": false,
+    "nonfoot": 0
+   },
+   {
+    "bearing": 90.0,
+    "hit": true,
+    "stopped": true,
+    "t_stop": 11.56,
+    "err_m": 0.08,
+    "believed": [
+     -0.048,
+     2.858
+    ],
+    "true": [
+     0.045,
+     3.066
+    ],
+    "fell": false,
+    "nonfoot": 0
+   }
+  ],
+  "hits": 4
+ }
+]

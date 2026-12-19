@@ -7,13 +7,15 @@ data, no AI model at run time) stands still for 1 s, wiggles every motor at once
 out from that wiggle which hip and knee motors belong to each leg and how they move its foot (it cannot tell the
 abduction motors apart, so it holds them still), and then trots by moving its feet through the map it just learned.
 The same learner then measures how it turns and walks to goals, including goals behind walls it is never told about,
-remembering where it got stuck (`run_nav.py`; its position and heading come from the simulator, see below).
+remembering where it got stuck (`run_nav.py`; there its position and heading come from the simulator, see below). In
+the `odo` lane they do not: with only its joint encoders and a noisy IMU, it counts its own position from what it
+measured about itself and stops where its count says the goal is.
 **Simulation only: nothing here ran on a real robot.**
 
 ```
 pip install -r requirements.txt
 python wiggle_to_walk/run.py        # fetches the 5 models (sha256-checked), runs wirings 0-9; last line: BOTINFO-RESULT
-python wiggle_to_walk/run_nav.py    # goals and walls (80 runs); last line: BOTINFO-RESULT
+python wiggle_to_walk/run_nav.py    # goals, walls and odo (130 runs); last line: BOTINFO-RESULT
 ```
 
 `--fresh` adds 500 runs on wirings never used while the learner was written; `--tau` adds the torque-limit check below.
@@ -103,22 +105,22 @@ orientation come from the simulator; in `imu` they do not (see `env_imu.py` for 
 
 ## Then: walking to goals, and around walls it is never told about (`run_nav.py`)
 
-**Where it is comes from the simulator.** In both lanes below, the direction and distance to the goal, the robot's own
+**Where it is comes from the simulator** (the `odo` lane, next section, removes it). In the `goals` and `walls` lanes, the direction and distance to the goal, the robot's own
 position and heading, and its measured speed come from the simulator's trunk position and yaw (a stand-in for a camera,
 a beacon or odometry), and its turn rate from the simulator's trunk angular velocity (a noise-free gyro). The robot
 does not work out where it is by itself. The walking learner is the `pose` one (`sm_turn.py` is `selfmodel_walk.py`
 with a turn knob added), so its wiggle fit also reads the simulator's trunk pose.
 
 1. It learns to walk exactly as in the `pose` lane (the same search; it returns at its first walk).
-2. It learns how it turns (8 tries of 4 s, 32 s): a knob k makes one side step longer than the other, either right
+2. It learns how it turns (8 tries of up to 4 s each, up to 32 s; a try that falls ends early): a knob k makes one side step longer than the other, either right
    legs L(1+k) and left legs L(1-k), or the outer legs at the stride its walk test passed and the inner legs at
    L(1-2|k|). Each way is tried at k = +-0.3 and +-0.6; a k is usable when both +k and -k ended with no fall and only
    feet on the floor. It keeps the largest usable k (the first way on a tie) and its turn rate per unit k (least squares
    through 0), then steers with k = bearing / (rate x 1 s), clipped to that k.
 3. `goals` lane (`nav_core.py`): 4 goals 3 m away at -90, -30, 30 and 90 degrees, one 12 s try each from the standing
    start. Reached: trunk within 0.3 m of the goal, no fall, only feet on the floor.
-4. `walls` lane (`maze_core.py`): after step 2 it also walks straight for 4 s to measure its speed (its speed at each k
-   comes from its turn tries) and tries its stride reversed once (4 s; usable if it ended at least 0.3 m behind its
+4. `walls` lane (`maze_core.py`): after step 2 it also walks straight once (up to 4 s) to measure its speed (its speed at each k
+   comes from its turn tries) and tries its stride reversed once (up to 4 s; usable if it ended at least 0.3 m behind its
    start with no fall and feet only). The goal is 4 m ahead. The world
    gets walls 0.6 m high and 0.1 m thick that the learner is never told about: `wall` (2.5 m wide across its path,
    2 m ahead), `cup` (the same wall with 1.3 m side walls, open toward the robot), `gap` (a wall across x = 2 m from
@@ -148,6 +150,46 @@ least 28 of 40: met (148 and 29). `walls`, Go2+Barkour vB with memory at least 2
 met at its bar (24 and 15 more, against 9). An earlier version of the goal code, not in this repo, missed its forecast
 (142 of 200 goals on wirings 5000-5009 against a bar of 150); this version was written after that miss.
 
+## Then: no position from the simulator (`run_nav.py --odo`)
+
+**What reaches the robot.** Only what `env_imu_turn.py` gives: 12 joint encoders (with noise), an IMU (gyro and
+accelerometer, each with white noise and a bias drawn per run), one torque limit for all 12 motors, the standing pose in
+its scrambled frame, and, after each 4 s practice try (in the walk search and the turn and speed tries below), the tape
+measure every lane has: where it ended up relative to where that try started, whether it fell and whether anything but
+a foot touched the floor. During a goal try it gets the encoders and the IMU and nothing else: no position, heading,
+orientation or tape. The learner is the `imu` one with the same turn knob as `sm_turn.py` (`smi_turn.py`).
+
+1. It learns to walk exactly as in the `imu` lane (the same search; it returns at its first walk).
+2. It stands still for 1 s and takes the gyro's mean yaw rate as its bias.
+3. It tries both ways to turn at k = +-0.3 and +-0.6 (8 tries of up to 4 s), keeps the largest k usable both ways and its
+   turn rate per unit k, as in the `goals` lane, then walks straight once (up to 4 s). For each usable k and for straight, it
+   works out its speed (the arc length from the tape's chord and its own gyro-measured turn, over the try's 4 s minus half
+   the 0.5 s ramp) and how far it slides sideways (the chord's angle minus half its turn). Steps 2-3 take up to 37 s (a try that falls ends early).
+4. Goals (`nav_odo.py`): 4 goals 3 m away at -90, -30, 30 and 90 degrees, one try of up to 20 s each from the standing
+   start. It counts its own position: heading from its gyro (bias removed), speed and slide from step 3 for the k it is
+   commanding. It steers toward the goal from that count; when the count says it is within 0.15 m, it stands still for
+   1 s and the try ends. Reached: it **stopped** within 0.5 m of the goal (the tape, after the try), did not fall and
+   touched the floor only with its feet. A try in which its count never reaches the goal does not count, wherever the
+   robot is.
+
+| `odo`, wirings 7000-7009 (4 goals each) | Go2 | Go1 | A1 | Spot | Barkour vB |
+|---|---|---|---|---|---|
+| goals reached (stopped within 0.5 m, no fall, feet only) | 40/40 | 16/40 | 39/40 | 8/40 | 40/40 |
+| median distance from the goal at the end of the try | 0.1145 m | 0.387 m | 0.206 m | 2.176 m | 0.160 m |
+
+(The medians are over every goal try it made, stopped or not, measured where the try ended; Go1's over 28. Spot's
+median is set by tries that fell (25 of its 40); over only the 9 tries in which it stopped, it is 0.200 m.) Go2, A1 and Barkour vB together: 119 of 120, median 0.156 m.
+A1's one miss: wiring 7002, the goal at 90 degrees, stopped 0.623 m away. The weak bodies, as they are: Go1 did not walk
+on 3 of its 10 wirings (7007-7009; the walk search ended without a walk), and of its other 28 goal tries, its count
+never reached the goal in 8, it stopped more than 0.5 m away in 2 (wiring 7002 at -30 degrees, 0.582 m; 7006 at -30
+degrees, 0.535 m), and in 2 more it stopped within 0.5 m but put something other than a foot on the floor (7002 at -90
+degrees, 0.485 m; 7006 at 90 degrees, 0.209 m). Spot fell in 25 of its 40 goal tries and put
+something other than a foot on the floor in 16; its count reached the goal in 9.
+
+The bar for this lane (Go2+A1+Barkour vB at least 100 of 120 within 0.5 m, median at most 0.30 m) was in the run script
+before wirings 7000-7009 were run (BotInfo's internal record, not public, so readers have only our word). Met: 119 and
+0.156 m. Wirings 0-2 were used while `nav_odo.py` was written; their rows are not in `results_odo.json`.
+
 ## Limits
 
 - Simulation only. MuJoCo's contacts are not a real floor. Go1, A1, Spot and Barkour vB are Menagerie's models with
@@ -163,6 +205,11 @@ met at its bar (24 and 15 more, against 9). An earlier version of the goal code,
   hidden wiring, with stalls judged against what the robot measured about itself. A stall mark is a fixed strip ahead
   of the robot, so a wall touched from the side is not marked, and a mark can cover part of an opening. One 12 s try per
   goal, one 90 s try per wall layout.
+- `--odo`: the speed and slide it counts with come from the tape after its practice tries, so a real robot would need
+  another way to measure those few tries (a marked floor, a person with a tape). Every goal try starts from the standing
+  start with the count at zero, and goals are 3 m away, so the count's drift over longer paths is not tested. The floor
+  is flat and the heading is the integral of the gyro's yaw axis alone. The IMU noise is our model (white noise and a
+  constant bias), not a real sensor's. There are no walls in this lane.
 
 ## Reproducing it
 
@@ -170,8 +217,8 @@ met at its bar (24 and 15 more, against 9). An earlier version of the goal code,
 first line `run.py` prints gives yours). mujoco is pinned; numpy is not. Walk rows are compared on `score_s` and `stop`
 only, and a search can branch on a last digit, so a DIFF on another OS, CPU or numpy version may be a floating-point
 difference rather than a different result. `run_learner.py` uses SIGALRM for its wall clock: Linux and macOS, not
-Windows. `run_nav.py` gave `BOTINFO-RESULT MATCH` (80 rows) from a fresh copy, models downloaded, on the same Mac and
-versions (11 min 50 s with 4 jobs); it compares whole rows, so the same floating-point caveat applies. `results.json` was written by an earlier version of `run_learner.py` whose rows have no `sensors` and `tau`
+Windows. `run_nav.py` gave `BOTINFO-RESULT MATCH` (130 rows: goals, walls and odo) from a fresh copy, models downloaded, on the
+same Mac and versions (10 min 43 s with `--jobs 6`); it compares whole rows, so the same floating-point caveat applies. `results.json` was written by an earlier version of `run_learner.py` whose rows have no `sensors` and `tau`
 fields; the lane name (`imu...`, `pose_taumax`) says which applied.
 
 ## Closest work we read (each from its own abstract or page, except where marked as our reading of a full text)
@@ -198,7 +245,7 @@ fields; the lane name (`imu...`, `pose_taumax`) says which applied.
   deep networks map one camera's video to how every 3D point moves with each actuator, trained by watching random
   commands, on manipulators.
 - Leg calibration, e.g. Bloesch et al., ICRA 2013 ([doi](https://doi.org/10.1109/icra.2013.6630924), [abstract](https://api.openalex.org/works/doi:10.1109/icra.2013.6630924)):
-  segment lengths, body dimensions, angular offsets and IMU biases fitted by nonlinear least squares.
+  segment lengths, body dimensions, angular offsets and accelerometer and gyroscope biases fitted by nonlinear least squares.
 
 - Lumelsky and Stepanov, "Path-planning strategies for a point mobile automaton moving amidst unknown obstacles of
   arbitrary shape", Algorithmica 1987 ([doi](https://doi.org/10.1007/bf01840369)): reaching a goal among obstacles that are
@@ -208,8 +255,9 @@ fields; the lane name (`imu...`, `pose_taumax`) says which applied.
   cells holding estimates of whether each is occupied, updated from sensor readings, used for navigation.
 - Koenig and Likhachev, "Fast replanning for navigation in unknown terrain", IEEE Transactions on Robotics 2005
   ([doi](https://doi.org/10.1109/tro.2004.838026), [abstract](https://api.openalex.org/works/doi:10.1109/tro.2004.838026)):
-  repeatedly finding a shortest path to the goal as the robot learns the terrain while it moves (D* Lite). Our planner
-  plans from scratch each time.
+  D* repeatedly determines a shortest path from the robot to the goal while it moves through terrain only incompletely
+  known, and replans faster than planning from scratch; their D* Lite determines the same paths. Our planner plans from
+  scratch each time.
 - Feng, Liang, Huang and Xu, "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
   arXiv 2611.38548, 2026 ([page](https://arxiv.org/abs/2611.38548)): a navigation policy learned with a teacher that
   sees only wall segments revealed by contact, distilled into a 32-number contact memory from proprioceptive history;
@@ -217,6 +265,12 @@ fields; the lane name (`imu...`, `pose_taumax`) says which applied.
   recurrent policy and 0.07 for reactive recovery. The closest work to our `walls` lane we found: it is trained, runs on
   a real robot and updates the target from its own proprioception; ours is not trained, learns its body from a wiggle, and reads its position
   from the simulator.
+
+- Dellaert, Noh, Agrawal and Kim, "Four Simple Proprioceptive Estimators for Legged Robots", arXiv 2605.23100, 2026
+  ([page](https://arxiv.org/abs/2605.23100)): legged-robot state estimators that use the feet's contacts to limit an
+  IMU's drift (attitude, position, velocity and IMU biases), from a contact-aided invariant EKF to a fixed-lag smoother.
+  Proprioceptive odometry is an established field; our `odo` lane is a much cruder count (gyro heading plus speeds the
+  robot measured in its own practice tries, no foot-contact model) on a body it learned from a wiggle.
 
 What this repo adds, as far as we found: the channel order, direction and zero are all hidden; the answer comes in
 closed form from 9 s of planted wiggling (after 1 s of standing still) with no training; and the same learner walks

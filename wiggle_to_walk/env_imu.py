@@ -5,7 +5,7 @@
 #    R^T (a - g), each with white noise and a constant bias drawn per run (gyro 0.005 rad/s + bias 0.002 rad/s,
 #    acc 0.05 m/s^2 + bias 0.05 m/s^2, per 2 ms sample);
 #  - joint encoders with noise: "q" +- 0.001 rad, "dq" +- 0.02 rad/s (std);
-#  - env.tau_max = ONE number on all 12 channels (the body's largest motor limit, as a spec sheet prints it), so the
+#  - env.tau_max = ONE number on all 12 channels (the body's largest motor limit), so the
 #    per-channel limit cannot mark the knees;
 #  - env.home_q stays: the standing pose in the scrambled frame (the joints read while standing; zero offsets hidden).
 # The grader side is unchanged: falls, non-foot contact, the forward distance x, y (a tape measure) and the 1 m goal.
